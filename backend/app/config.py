@@ -16,8 +16,15 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 logger = logging.getLogger("mindcare.config")
 
+# Local layout: <repo>/backend/app/config.py -> repo root is parents[2].
+# Docker layout: /app/app/config.py -> repo root is /app (no frontend next to /).
 BACKEND_DIR = Path(__file__).resolve().parents[1]
-REPO_ROOT = BACKEND_DIR.parent
+_CANDIDATE_ROOT = BACKEND_DIR.parent
+REPO_ROOT = (
+    _CANDIDATE_ROOT
+    if (_CANDIDATE_ROOT / "frontend").is_dir() or (_CANDIDATE_ROOT / "scripts").is_dir()
+    else BACKEND_DIR
+)
 DATA_DIR = Path(__file__).resolve().parent / "data"
 
 
