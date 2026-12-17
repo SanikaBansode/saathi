@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MindCare icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6fa6e3"/>
+      <stop offset="100%" stop-color="#7a5eb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="150" fill="#f2f7fd" opacity="0.18"/>
+  <path d="M256 392c-12 0-24-4-33-13-46-42-101-96-101-160 0-50 38-88 86-88 22 0 41 9 55 25 14-16 33-25 55-25 48 0 86 38 86 88 0 64-55 118-101 160-9 9-21 13-33 13z" fill="#f2f7fd"/>
+  <path d="M164 256h48l20-40 28 80 24-56 16 32h48" fill="none" stroke="#4c86d1" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

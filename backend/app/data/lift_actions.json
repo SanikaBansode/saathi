@@ -1,0 +1,128 @@
+[
+  {
+    "id": "walk",
+    "icon": "🚶",
+    "title": {
+      "en": "A 10-minute walk",
+      "hi": "10 मिनट की सैर",
+      "hinglish": "10 minute ki walk"
+    },
+    "text": {
+      "en": "Step outside, even to the gate. Move your body a little.",
+      "hi": "बाहर निकलें, गेट तक ही सही। शरीर थोड़ा हिलाएँ।",
+      "hinglish": "Bahar niklo, gate tak hi sahi. Body thodi hilao."
+    }
+  },
+  {
+    "id": "sunlight",
+    "icon": "☀️",
+    "title": {
+      "en": "Ten minutes of sun",
+      "hi": "10 मिनट धूप",
+      "hinglish": "10 minute dhoop"
+    },
+    "text": {
+      "en": "Sit near a window or in the sun. Morning light helps most.",
+      "hi": "खिड़की के पास या धूप में बैठें। सुबह की रोशनी सबसे अच्छी है।",
+      "hinglish": "Window ke paas ya dhoop mein baitho. Subah ki roshni sabse acchi hai."
+    }
+  },
+  {
+    "id": "food",
+    "icon": "🥛",
+    "title": {
+      "en": "Water and a proper meal",
+      "hi": "पानी और पूरा खाना",
+      "hinglish": "Paani aur pura khana"
+    },
+    "text": {
+      "en": "Drink water and eat something, even if you are not hungry.",
+      "hi": "पानी पिएँ और कुछ खाएँ, भूख न लगे तो भी।",
+      "hinglish": "Paani piyo aur kuch khao, bhookh na lage to bhi."
+    }
+  },
+  {
+    "id": "talk",
+    "icon": "💬",
+    "title": {
+      "en": "Message one person",
+      "hi": "एक व्यक्ति को संदेश भेजें",
+      "hinglish": "Ek insaan ko message karo"
+    },
+    "text": {
+      "en": "Send one small message to a friend or cousin. No big talk needed.",
+      "hi": "किसी दोस्त या भाई-बहन को एक छोटा संदेश भेजें। बड़ी बात जरूरी नहीं।",
+      "hinglish": "Kisi dost ya cousin ko ek chhota message bhejo. Badi baat zaroori nahi."
+    }
+  },
+  {
+    "id": "sleep",
+    "icon": "🌙",
+    "title": {
+      "en": "Sleep on time",
+      "hi": "समय पर सोएँ",
+      "hinglish": "Time par so jao"
+    },
+    "text": {
+      "en": "Keep the phone away and sleep by 11 pm tonight.",
+      "hi": "फोन दूर रखें और आज 11 बजे तक सो जाएँ।",
+      "hinglish": "Phone door rakho aur aaj 11 baje tak so jao."
+    }
+  },
+  {
+    "id": "tidy",
+    "icon": "🧹",
+    "title": {
+      "en": "Tidy one small corner",
+      "hi": "एक छोटा कोना साफ करें",
+      "hinglish": "Ek chhota corner saaf karo"
+    },
+    "text": {
+      "en": "Clear your desk or one shelf. Small is enough.",
+      "hi": "मेज़ या एक शेल्फ साफ करें। छोटा काफी है।",
+      "hinglish": "Desk ya ek shelf saaf karo. Chhota kaafi hai."
+    }
+  },
+  {
+    "id": "music",
+    "icon": "🎧",
+    "title": {
+      "en": "One song you like",
+      "hi": "आपका पसंदीदा एक गाना",
+      "hinglish": "Ek pasandida gaana"
+    },
+    "text": {
+      "en": "Play it and do nothing else for three minutes.",
+      "hi": "इसे चलाएँ और तीन मिनट कुछ और न करें।",
+      "hinglish": "Ise chalao aur teen minute kuch aur mat karo."
+    }
+  },
+  {
+    "id": "breathe",
+    "icon": "🫧",
+    "title": {
+      "en": "Two minutes of slow breathing",
+      "hi": "दो मिनट धीमी साँस",
+      "hinglish": "Do minute dheemi saans"
+    },
+    "text": {
+      "en": "Breathe in for 4, out for 6. Repeat ten times.",
+      "hi": "4 तक साँस लें, 6 में छोड़ें। दस बार दोहराएँ।",
+      "hinglish": "4 tak saans lo, 6 mein chhodo. Das baar repeat karo."
+    }
+  },
+  {
+    "id": "write",
+    "icon": "📔",
+    "title": {
+      "en": "Three lines in the journal",
+      "hi": "जर्नल में तीन पंक्तियाँ",
+      "hinglish": "Journal mein teen line"
+    },
+    "text": {
+      "en": "Write what happened today, in plain words.",
+      "hi": "आज क्या हुआ, सीधे शब्दों में लिखें।",
+      "hinglish": "Aaj kya hua, seedhe shabdon mein likho."
+    }
+  }
+]

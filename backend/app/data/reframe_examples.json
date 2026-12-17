@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "en": {
+      "negative_thought": "I am boring, so nobody wants to talk to me.",
+      "evidence": "For: I went quiet at the freshers' party. Against: My lab partner asked for my help twice this week. My cousin laughed at my joke on Saturday.",
+      "balanced": "I find parties hard, but the people who know me do enjoy talking to me. I can start with one-to-one talks."
+    },
+    "hi": {
+      "negative_thought": "मैं बोरिंग हूँ, इसलिए किसी को मुझसे बात नहीं करनी।",
+      "evidence": "पक्ष में: फ्रेशर्स पार्टी में मैं चुप रहा/रही। खिलाफ़: इस हफ़्ते लैब पार्टनर ने दो बार मदद माँगी। शनिवार को मेरी बात पर मेरा कज़िन हँसा।",
+      "balanced": "पार्टियाँ मुझे मुश्किल लगती हैं, लेकिन जो मुझे जानते हैं वे मुझसे बात करना पसंद करते हैं। मैं एक-दो लोगों से शुरुआत कर सकता/सकती हूँ।"
+    },
+    "hinglish": {
+      "negative_thought": "Main boring hoon, isliye koi mujhse baat nahi karna chahta.",
+      "evidence": "For: Freshers party mein main chup tha/thi. Against: Lab partner ne is week 2 baar help maangi. Saturday ko mere joke par cousin hasa.",
+      "balanced": "Parties mujhe hard lagti hain, but jo mujhe jaante hain wo mujhse baat karna enjoy karte hain. Main one-to-one baat se shuru kar sakta/sakti hoon."
+    }
+  },
+  {
+    "id": 2,
+    "en": {
+      "negative_thought": "I froze in class today, so I will never be able to speak in front of people.",
+      "evidence": "For: I forgot my point when the teacher looked at me. Against: I answered one question in the last class. I spoke clearly in my project group last month.",
+      "balanced": "I froze once today. That was one hard moment, not a final result. More practice can help me stay a little calmer next time."
+    },
+    "hi": {
+      "negative_thought": "आज क्लास में मैं अटक गया/गई, इसलिए मैं कभी लोगों के सामने नहीं बोल पाऊँगा/पाऊँगी।",
+      "evidence": "पक्ष में: शिक्षक ने देखा तो मैं अपनी बात भूल गया/गई। खिलाफ़: पिछली क्लास में मैंने एक सवाल का जवाब दिया था। पिछले महीने प्रोजेक्ट ग्रुप में साफ़ बोला/बोली थी।",
+      "balanced": "आज एक बार मैं अटक गया/गई। वह एक मुश्किल पल था, अंतिम नतीजा नहीं। अभ्यास से अगली बार थोड़ा शांत रहने में मदद मिल सकती है।"
+    },
+    "hinglish": {
+      "negative_thought": "Aaj class mein main freeze ho gaya/gayi, isliye main kabhi logon ke saamne bol nahi paunga/paungi.",
+      "evidence": "For: Teacher ne dekha to main apna point bhool gaya/gayi. Against: Last class mein maine ek question ka answer diya tha. Last month project group mein clearly bola/boli thi.",
+      "balanced": "Aaj ek baar main freeze hua/hui. Wo ek hard moment tha, final result nahi. Practice se next time thoda calm rehne mein help mil sakti hai."
+    }
+  },
+  {
+    "id": 3,
+    "en": {
+      "negative_thought": "If I say no to my friend, they will leave me.",
+      "evidence": "For: They looked upset when I said I was busy. Against: They messaged me again that evening. I have helped them many times before. A real friend can hear a polite no.",
+      "balanced": "My friend may feel disappointed for a moment, but one polite no does not end a friendship. I can say no and still care about them."
+    },
+    "hi": {
+      "negative_thought": "अगर मैंने दोस्त को ना कहा, तो वह मुझे छोड़ देगा/देगी।",
+      "evidence": "पक्ष में: जब मैंने कहा कि मैं व्यस्त हूँ, तो वह उदास लगा/लगी। खिलाफ़: उस शाम उसने फिर संदेश किया। मैंने पहले कई बार मदद की है। सच्चा दोस्त विनम्र ना सुन सकता है।",
+      "balanced": "मेरा दोस्त एक पल के लिए निराश हो सकता है, लेकिन एक विनम्र ना से दोस्ती खत्म नहीं होती। मैं ना भी कह सकता/सकती हूँ और उसकी परवाह भी कर सकता/सकती हूँ।"
+    },
+    "hinglish": {
+      "negative_thought": "Agar maine dost ko no bola, to wo mujhe chhod dega/degi.",
+      "evidence": "For: Jab maine kaha main busy hoon, to wo upset laga/lagi. Against: Us shaam usne phir message kiya. Maine pehle kai baar help ki hai. Sachha dost polite no sun sakta hai.",
+      "balanced": "Mera dost ek pal ke liye disappointed ho sakta hai, but ek polite no se friendship khatam nahi hoti. Main no bhi keh sakta/sakti hoon aur unki care bhi kar sakta/sakti hoon."
+    }
+  }
+]

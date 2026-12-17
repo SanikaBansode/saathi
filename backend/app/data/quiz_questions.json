@@ -1,0 +1,37 @@
+[
+  {
+    "id": "speaking",
+    "category": "speaking",
+    "text_en": "I feel confident speaking in class.",
+    "text_hi": "मैं कक्षा में आत्मविश्वास से बोल पाता/पाती हूँ।",
+    "text_hinglish": "Main class mein confidently bol pata/pati hoon."
+  },
+  {
+    "id": "family",
+    "category": "family",
+    "text_en": "I can share my thoughts with my parents without fear.",
+    "text_hi": "मैं अपने माता-पिता से बिना डर के अपने विचार साझा कर पाता/पाती हूँ।",
+    "text_hinglish": "Main apne parents se bina dar ke apne thoughts share kar pata/pati hoon."
+  },
+  {
+    "id": "social",
+    "category": "social",
+    "text_en": "I find it easy to start a conversation with new people.",
+    "text_hi": "मुझे नए लोगों से बातचीत शुरू करना आसान लगता है।",
+    "text_hinglish": "Mujhe naye logon se baat shuru karna easy lagta hai."
+  },
+  {
+    "id": "saying_no",
+    "category": "saying_no",
+    "text_en": "I can say no when I really do not want to do something.",
+    "text_hi": "जब मैं सच में कुछ नहीं करना चाहता/चाहती, तो मैं मना कर पाता/पाती हूँ।",
+    "text_hinglish": "Jab main sach mein kuch nahi karna chahta/chahti, to main na keh pata/pati hoon."
+  },
+  {
+    "id": "exam_pressure",
+    "category": "exam_pressure",
+    "text_en": "I stay calm when exams are near.",
+    "text_hi": "परीक्षा नज़दीक आने पर भी मैं शांत रहता/रहती हूँ।",
+    "text_hinglish": "Exam paas aane par bhi main shaant rehta/rehti hoon."
+  }
+]

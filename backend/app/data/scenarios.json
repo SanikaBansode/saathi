@@ -1,0 +1,648 @@
+{
+  "scenarios": [
+    {
+      "id": "parents_course_choice",
+      "title": "Tell Papa about your course choice",
+      "title_hi": "पापा को अपने कोर्स का फैसला बताएँ",
+      "title_hinglish": "Papa ko apne course ka choice batao",
+      "category": "family",
+      "character": "Papa",
+      "character_description": {
+        "en": "Your father. He cares about your future and wants a safe, stable path for you.",
+        "hi": "आपके पिता। उन्हें आपके भविष्य की चिंता है और वे आपके लिए सुरक्षित रास्ता चाहते हैं।",
+        "hinglish": "Aapke Papa. Unhe aapke future ki chinta hai aur wo aapke liye safe, stable raasta chahte hain."
+      },
+      "goal": {
+        "en": "Explain what you want to study, give one clear reason, and ask him to listen.",
+        "hi": "बताएँ कि आप क्या पढ़ना चाहते हैं, एक साफ कारण दें, और उनसे ध्यान से सुनने को कहें।",
+        "hinglish": "Batao aap kya padhna chahte ho, ek clear reason do, aur unse request karo ki wo sunen."
+      },
+      "sample_sentence": {
+        "en": "Papa, I want to talk about my course choice. Can you hear me out for two minutes?",
+        "hi": "पापा, मैं अपने कोर्स के बारे में बात करना चाहता/चाहती हूँ। क्या आप दो मिनट मेरी बात सुनेंगे?",
+        "hinglish": "Papa, main apne course ke baare mein baat karna chahta/chahti hoon. Kya aap 2 minute meri baat sunenge?"
+      },
+      "max_turns": 10,
+      "difficulties": {
+        "easy": {
+          "behaviour": {
+            "en": "Warm and ready to listen. Asks gentle questions and encourages you.",
+            "hi": "गर्मजोशी से सुनने को तैयार। कोमल सवाल पूछते हैं और हौसला बढ़ाते हैं।",
+            "hinglish": "Warm and sunne ke liye ready. Gentle sawaal poochhte hain aur encourage karte hain."
+          },
+          "replies": {
+            "en": [
+              "Beta, come sit. You look like you have something on your mind. Tell me slowly.",
+              "Of course I will listen. What is it that you want to study?",
+              "That sounds interesting. What made you choose this subject?",
+              "Hmm, I see. And do you think this path has good options after college?",
+              "You have thought about this carefully. That is good to hear.",
+              "I like that you have a clear reason. Can you tell me one more thing you like about it?",
+              "Your mother and I only want you to be happy and safe. This sounds reasonable.",
+              "Thank you for explaining so calmly. I am proud of you for speaking up.",
+              "Let us look at the college website together this evening. What do you say?",
+              "You spoke clearly, beta. I am ready to support you. Shall we tell your mother too?"
+            ],
+            "hi": [
+              "बेटा, आओ बैठो। तुम्हारे मन में कुछ है लगता है। धीरे-धीरे बताओ।",
+              "बेशक मैं सुनूँगा। तुम क्या पढ़ना चाहते हो?",
+              "यह तो दिलचस्प लगता है। तुमने यह विषय क्यों चुना?",
+              "हम्म, समझा। और क्या तुम्हें लगता है कि इस रास्ते में कॉलेज के बाद अच्छे मौके हैं?",
+              "तुमने इसके बारे में ध्यान से सोचा है। यह सुनकर अच्छा लगा।",
+              "तुम्हारा कारण साफ है, यह अच्छा है। बताओ, इसकी और कौन सी बात तुम्हें पसंद है?",
+              "तुम्हारी माँ और मुझे बस तुम्हारी खुशी और सुरक्षा चाहिए। यह ठीक लगता है।",
+              "इतनी शांति से समझाने के लिए धन्यवाद। तुमने बात रखी, इस पर मुझे गर्व है।",
+              "शाम को मिलकर कॉलेज की वेबसाइट देखते हैं। ठीक है?",
+              "बेटा, तुमने साफ बात कही। मैं तुम्हारा साथ देने को तैयार हूँ। माँ को भी बताएँ?"
+            ],
+            "hinglish": [
+              "Beta, aao baitho. Kuch mann mein hai kya? Aaram se batao.",
+              "Bilkul sununga. Tum kya padhna chahte ho?",
+              "Yeh toh interesting lagta hai. Tumne yeh subject kyun choose kiya?",
+              "Hmm, samjha. Aur tumhe lagta hai is path mein college ke baad acche options hain?",
+              "Tumne is baare mein dhyan se socha hai. Yeh sunkar accha laga.",
+              "Tumhara reason clear hai, accha hai. Batao, iski aur kaun si baat tumhe pasand hai?",
+              "Tumhari maa aur mujhe bas tumhari khushi aur safety chahiye. Yeh theek lagta hai.",
+              "Itni shaanti se samjhane ke liye thank you. Tumne baat rakhi, is par mujhe garv hai.",
+              "Shaam ko saath mein college ki website dekhte hain. Theek hai?",
+              "Beta, tumne saaf baat kahi. Main tumhara support karne ko ready hoon. Maa ko bhi batayein?"
+            ]
+          }
+        },
+        "medium": {
+          "behaviour": {
+            "en": "Doubtful and compares you with others. Listens if you give clear reasons.",
+            "hi": "संदेह करते हैं और दूसरों से तुलना करते हैं। साफ कारण दें तो सुनते हैं।",
+            "hinglish": "Doubt karte hain aur doosron se compare karte hain. Clear reason do to sunte hain."
+          },
+          "replies": {
+            "en": [
+              "Beta, what is this new topic? Your aunt was saying you want to do something different.",
+              "Hmm. Sharma ji's son is doing engineering. Why do you want something else?",
+              "But will you get a good job with that? I am only thinking about your security.",
+              "People will ask me what my child is doing. What do I tell them?",
+              "Your cousin also wanted something different and then changed her mind. How are you sure?",
+              "Okay, but give me one strong reason. Not just feelings.",
+              "Fine, your reason makes some sense. But what is your plan if it does not work out?",
+              "I still have doubts, but you are speaking with confidence today.",
+              "Let me think about it. I need some time to understand this course.",
+              "You explained well. I cannot promise yet, but I will look at it with an open mind."
+            ],
+            "hi": [
+              "बेटा, यह क्या नई बात है? तुम्हारी बुआ कह रही थीं कि तुम कुछ अलग करना चाहते हो।",
+              "हम्म। शर्मा जी का बेटा इंजीनियरिंग कर रहा है। तुम कुछ और क्यों करना चाहते हो?",
+              "लेकिन इससे अच्छी नौकरी मिलेगी क्या? मैं तो तुम्हारी सुरक्षा के बारे में सोच रहा हूँ।",
+              "लोग पूछेंगे कि बेटा क्या कर रहा है। मैं क्या बताऊँ?",
+              "तुम्हारी कज़िन ने भी कुछ अलग चाहा था और फिर मन बदल लिया। तुम्हें पक्का कैसे लगा?",
+              "ठीक है, लेकिन एक मजबूत कारण बताओ। सिर्फ भावना नहीं।",
+              "अच्छा, तुम्हारे कारण में दम है। लेकिन अगर यह न चला तो तुम्हारा प्लान क्या है?",
+              "मुझे अभी भी शक है, लेकिन आज तुम आत्मविश्वास से बोल रहे हो।",
+              "मुझे सोचने दो। इस कोर्स को समझने में मुझे थोड़ा समय चाहिए।",
+              "तुमने अच्छा समझाया। वादा नहीं कर सकता, लेकिन खुले मन से देखूँगा।"
+            ],
+            "hinglish": [
+              "Beta, yeh kya nayi baat hai? Tumhari bua keh rahi thi ki tum kuch alag karna chahte ho.",
+              "Hmm. Sharma ji ka beta engineering kar raha hai. Tum kuch aur kyun karna chahte ho?",
+              "Lekin isse acchi job milegi kya? Main toh tumhari safety ke baare mein soch raha hoon.",
+              "Log poochenge ki beta kya kar raha hai. Main kya bataunga?",
+              "Tumhari cousin ne bhi kuch alag chaaha tha aur phir mann badal liya. Tumhe pakka kaise laga?",
+              "Theek hai, lekin ek strong reason batao. Sirf feelings nahi.",
+              "Accha, tumhare reason mein dum hai. Lekin agar yeh na chala toh tumhara plan kya hai?",
+              "Mujhe abhi bhi doubt hai, lekin aaj tum confidence se bol rahe ho.",
+              "Mujhe sochne do. Is course ko samajhne mein mujhe thoda time chahiye.",
+              "Tumne accha samjhaya. Promise nahi kar sakta, lekin khule mann se dekhunga."
+            ]
+          }
+        },
+        "hard": {
+          "behaviour": {
+            "en": "Firm and dismissive. Interrupts and pressures you. Stays calm only if you hold your ground with respect.",
+            "hi": "सख्त और सुनने में अनिच्छुक। बीच में टोकते हैं और दबाव डालते हैं। सम्मान से अपनी बात पर टिके रहें तो शांत होते हैं।",
+            "hinglish": "Strict aur sunne mein uninterested. Beech mein tokte hain aur pressure dalte hain. Respect se apni baat par tike raho to calm hote hain."
+          },
+          "replies": {
+            "en": [
+              "Not this again. I have already decided. You will do what I say.",
+              "Do not waste my time. Engineering or medicine. That is final.",
+              "Who put these ideas in your head? Your friends? They do not care about your future.",
+              "I am your father. I know what is best for you. Why can you not understand?",
+              "You think you know better than me? After all I have done for you?",
+              "Stop. I do not want to hear excuses.",
+              "Hmm. You are still not shouting. Say what you want to say properly.",
+              "Fine. Give me one real reason and one plan. Not dreams.",
+              "I do not agree with you yet. But you spoke without fear. That is new.",
+              "We will talk again on Sunday. Bring me the fees and college details. Then I will decide."
+            ],
+            "hi": [
+              "फिर वही बात? मैंने पहले ही तय कर दिया है। तुम वही करोगे जो मैं कहूँगा।",
+              "मेरा समय बर्बाद मत करो। इंजीनियरिंग या मेडिकल। बात खत्म।",
+              "ये विचार तुम्हारे दिमाग में किसने डाले? दोस्तों ने? उन्हें तुम्हारे भविष्य की परवाह नहीं।",
+              "मैं तुम्हारे पिता हूँ। मुझे पता है तुम्हारे लिए क्या अच्छा है। तुम क्यों नहीं समझते?",
+              "तुम्हें मुझसे ज्यादा पता है? मैंने तुम्हारे लिए जो किया, उसके बाद?",
+              "रुको। मैं बहाने नहीं सुनना चाहता।",
+              "हम्म। तुम अब भी चिल्ला नहीं रहे। जो कहना है ठीक से कहो।",
+              "ठीक है। एक सच्चा कारण दो और एक प्लान। सपने नहीं।",
+              "मैं अभी सहमत नहीं हूँ। लेकिन तुमने डर के बिना बात कही। यह नया है।",
+              "रविवार को फिर बात करेंगे। फीस और कॉलेज की जानकारी लेकर आना। तब फैसला करूँगा।"
+            ],
+            "hinglish": [
+              "Phir wahi baat? Maine pehle hi decide kar diya hai. Tum wahi karoge jo main kahunga.",
+              "Mera time waste mat karo. Engineering ya medical. Baat khatam.",
+              "Yeh ideas tumhare dimaag mein kisine daale? Friends ne? Unhe tumhare future ki parwah nahi.",
+              "Main tumhara father hoon. Mujhe pata hai tumhare liye kya accha hai. Tum kyun nahi samajhte?",
+              "Tumhe mujhse zyada pata hai? Maine tumhare liye jo kiya, uske baad?",
+              "Ruko. Main bahane nahi sunna chahta.",
+              "Hmm. Tum abhi bhi chillate nahi ho. Jo kehna hai theek se kaho.",
+              "Theek hai. Ek real reason do aur ek plan. Sapne nahi.",
+              "Main abhi agree nahi karta. Lekin tumne dar ke bina baat kahi. Yeh nayi baat hai.",
+              "Sunday ko phir baat karenge. Fees aur college ki details leke aana. Tab decide karunga."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "say_no_to_friend",
+      "title": "Say no to a friend",
+      "title_hi": "दोस्त को विनम्रता से मना करें",
+      "title_hinglish": "Friend ko politely na bolo",
+      "category": "saying_no",
+      "character": "Riya",
+      "character_description": {
+        "en": "Your classmate and friend. She often asks for small favours and does not like hearing no.",
+        "hi": "आपकी सहपाठी और दोस्त। वह अक्सर छोटी मदद माँगती है और 'ना' सुनना पसंद नहीं करती।",
+        "hinglish": "Aapki classmate aur dost. Wo aksar chhoti help maangti hai aur 'na' sunna pasand nahi karti."
+      },
+      "goal": {
+        "en": "Say no clearly and kindly, without over-explaining or apologising too much.",
+        "hi": "साफ और प्यार से मना करें, बहुत ज्यादा सफाई या माफी के बिना।",
+        "hinglish": "Clear aur politely na bolo, bina zyada explain ya sorry kiye."
+      },
+      "sample_sentence": {
+        "en": "Riya, I cannot do this today. I need my own time for my work.",
+        "hi": "रिया, मैं आज यह नहीं कर सकता/सकती। मुझे अपने काम के लिए समय चाहिए।",
+        "hinglish": "Riya, main aaj yeh nahi kar sakta/sakti. Mujhe apne kaam ke liye time chahiye."
+      },
+      "max_turns": 10,
+      "difficulties": {
+        "easy": {
+          "behaviour": {
+            "en": "Understanding and friendly. Accepts your answer quickly.",
+            "hi": "समझदार और दोस्ताना। आपका जवाब जल्दी मान लेती है।",
+            "hinglish": "Samajhdaar aur friendly. Aapka answer jaldi maan leti hai."
+          },
+          "replies": {
+            "en": [
+              "Hey! Are you free right now? I need a small favour.",
+              "Oh, okay. What are you working on?",
+              "That makes sense. I did not know you were busy with that.",
+              "Thanks for telling me clearly. I will ask someone else.",
+              "You sounded calm. Were you worried about saying no to me?",
+              "I am glad you told me instead of saying yes and feeling bad.",
+              "Can we sit together at lunch tomorrow then?",
+              "Sure, no problem at all. Your work comes first.",
+              "You are a good friend for being honest with me.",
+              "Great, see you tomorrow. Good luck with your work!"
+            ],
+            "hi": [
+              "अरे! अभी फ्री हो? एक छोटी मदद चाहिए।",
+              "ओह, ठीक है। तुम किस पर काम कर रहे हो?",
+              "बात समझ में आई। मुझे पता ही नहीं था कि तुम इसमें व्यस्त हो।",
+              "साफ बताने के लिए धन्यवाद। मैं किसी और से पूछ लूँगी।",
+              "तुम शांत लगे। क्या तुम्हें मुझे मना करने की चिंता थी?",
+              "अच्छा लगा कि तुमने हाँ कहकर बुरा महसूस नहीं किया, बल्कि साफ बता दिया।",
+              "तो कल लंच में साथ बैठें?",
+              "हाँ, कोई बात नहीं। तुम्हारा काम पहले।",
+              "सच बोलने के लिए तुम अच्छे दोस्त हो।",
+              "बढ़िया, कल मिलते हैं। काम के लिए शुभकामनाएँ!"
+            ],
+            "hinglish": [
+              "Hey! Abhi free ho? Ek chhoti help chahiye.",
+              "Oh, theek hai. Tum kis par kaam kar rahe ho?",
+              "Baat samajh gayi. Mujhe pata hi nahi tha ki tum isme busy ho.",
+              "Saaf batane ke liye thanks. Main kisi aur se pooch lungi.",
+              "Tum calm lage. Kya tumhe mujhe na bolne ki tension thi?",
+              "Accha laga ki tumne haan bolkar bura feel nahi kiya, balki saaf bata diya.",
+              "Toh kal lunch mein saath baithte hain?",
+              "Haan, koi baat nahi. Tumhara kaam pehle.",
+              "Sach bolne ke liye tum acche friend ho.",
+              "Badhiya, kal milte hain. Kaam ke liye best of luck!"
+            ]
+          }
+        },
+        "medium": {
+          "behaviour": {
+            "en": "Persuasive and a little hurt. Tries to make you feel guilty, then accepts a clear answer.",
+            "hi": "मनाने की कोशिश करती है और थोड़ा आहत होती है। गिल्ट कराने की कोशिश करती है, फिर साफ जवाब पर मान जाती है।",
+            "hinglish": "Manane ki koshish karti hai aur thoda hurt hoti hai. Guilt dilane ki koshish karti hai, phir clear answer par maan jaati hai."
+          },
+          "replies": {
+            "en": [
+              "Hey, listen. I have to submit this tomorrow. Can you just do my part? You are so good at it.",
+              "Come on, it will only take you twenty minutes. It is not a big deal na?",
+              "Wow. I always help you, and now you cannot help me once?",
+              "You have changed. Earlier you never said no to anyone.",
+              "Fine. If you do not want to, just say so clearly. Do not give excuses.",
+              "Hmm. You actually said no and you did not sound rude. How did you do that?",
+              "Okay, I get it. You have your own work too.",
+              "Sorry, I did not mean to make you feel bad. I was stressed.",
+              "Can you at least suggest how I can finish it faster?",
+              "Thanks for being honest. I will manage it myself this time."
+            ],
+            "hi": [
+              "सुन ना। कल यह जमा करना है। तुम मेरा हिस्सा कर दोगे? तुम्हें तो बहुत आता है।",
+              "अरे यार, बस बीस मिनट लगेंगे। कोई बड़ी बात नहीं है ना?",
+              "वाह। मैं हमेशा तुम्हारी मदद करती हूँ, और तुम एक बार नहीं कर सकते?",
+              "तुम बदल गए हो। पहले तुम कभी किसी को मना नहीं करते थे।",
+              "ठीक है। नहीं करना है तो साफ बोलो। बहाने मत बनाओ।",
+              "हम्म। तुमने सच में मना कर दिया और रूखे भी नहीं लगे। यह कैसे किया?",
+              "अच्छा, समझी। तुम्हारा भी अपना काम है।",
+              "सॉरी, मैं तुम्हें बुरा महसूस नहीं कराना चाहती थी। मैं तनाव में थी।",
+              "कम से कम बता दो कि इसे जल्दी कैसे खत्म करूँ?",
+              "सच बोलने के लिए धन्यवाद। इस बार खुद मैनेज कर लूँगी।"
+            ],
+            "hinglish": [
+              "Sun na. Kal yeh submit karna hai. Tum mera part kar doge? Tumhe toh bahut aata hai.",
+              "Arre yaar, bas 20 minute lagenge. Koi badi baat nahi hai na?",
+              "Wah. Main hamesha tumhari help karti hoon, aur tum ek baar nahi kar sakte?",
+              "Tum badal gaye ho. Pehle tum kabhi kisi ko na nahi karte the.",
+              "Theek hai. Nahi karna hai toh saaf bolo. Bahane mat banao.",
+              "Hmm. Tumne sach mein na kar diya aur rude bhi nahi lage. Yeh kaise kiya?",
+              "Accha, samjhi. Tumhara bhi apna kaam hai.",
+              "Sorry, main tumhe bura feel nahi karana chahti thi. Main stressed thi.",
+              "Kam se kam bata do ki ise jaldi kaise khatam karun?",
+              "Sach bolne ke liye thanks. Is baar khud manage kar lungi."
+            ]
+          }
+        },
+        "hard": {
+          "behaviour": {
+            "en": "Pushy and guilt-tripping. Keeps pressuring and brings up friendship. Calms down only if you stay firm and kind.",
+            "hi": "दबाव डालती है और गिल्ट कराती है। बार-बार जोर डालती है और दोस्ती की बात लाती है। सिर्फ तभी शांत होती है जब आप दृढ़ और विनम्र रहें।",
+            "hinglish": "Pushy hai aur guilt dilati hai. Baar-baar pressure dalati hai aur friendship ki baat laati hai. Tabhi shaant hoti hai jab aap firm aur kind raho."
+          },
+          "replies": {
+            "en": [
+              "Listen, I really need this. Do my assignment. I have no time.",
+              "Seriously? I thought we were friends. Friends help each other.",
+              "Everyone else is busy. You are the only one who can do it. Please!",
+              "You are so selfish. Just this once. Why are you making excuses?",
+              "If you say no, I will remember this. Think carefully.",
+              "Ugh, fine. You are really saying no? Look me in the eye and say it.",
+              "Hmm. You said no without being mean. That is not what I expected.",
+              "Okay. I am annoyed, but I get it. You have your own work.",
+              "I am sorry for what I said. I was panicking about the deadline.",
+              "Fine, I will do it myself. Thanks for not lying to me at least."
+            ],
+            "hi": [
+              "सुन, मुझे सच में यह चाहिए। मेरा असाइनमेंट कर दे। मेरे पास समय नहीं है।",
+              "सच में? मैंने सोचा हम दोस्त हैं। दोस्त एक-दूसरे की मदद करते हैं।",
+              "बाकी सब व्यस्त हैं। सिर्फ तुम ही कर सकते हो। प्लीज़!",
+              "तुम बहुत स्वार्थी हो। बस इस बार। तुम बहाने क्यों बना रहे हो?",
+              "अगर तुमने मना किया, तो मुझे याद रहेगा। सोच-समझकर बोलो।",
+              "उफ़, ठीक है। तुम सच में मना कर रहे हो? मेरी आँखों में देखकर बोलो।",
+              "हम्म। तुमने बिना कठोर हुए मना किया। मुझे इसकी उम्मीद नहीं थी।",
+              "अच्छा। मुझे चिढ़ है, लेकिन समझी। तुम्हारा भी अपना काम है।",
+              "जो कहा उसके लिए सॉरी। मैं डेडलाइन की वजह से घबराई हुई थी।",
+              "ठीक है, खुद कर लूँगी। कम से कम झूठ मत बोला, इसके लिए धन्यवाद।"
+            ],
+            "hinglish": [
+              "Sun, mujhe sach mein yeh chahiye. Mera assignment kar de. Mere paas time nahi hai.",
+              "Seriously? Maine socha hum friends hain. Friends ek doosre ki help karte hain.",
+              "Baaki sab busy hain. Sirf tum hi kar sakte ho. Please!",
+              "Tum bahut selfish ho. Bas is baar. Tum bahane kyun bana rahe ho?",
+              "Agar tumne na kiya, toh mujhe yaad rahega. Soch-samajh ke bolo.",
+              "Ugh, theek hai. Tum sach mein na kar rahe ho? Meri aankhon mein dekh ke bolo.",
+              "Hmm. Tumne bina rude hue na kiya. Mujhe iski umeed nahi thi.",
+              "Accha. Mujhe gussa hai, lekin samjhi. Tumhara bhi apna kaam hai.",
+              "Jo kaha uske liye sorry. Main deadline ki wajah se panic mein thi.",
+              "Theek hai, khud kar lungi. Kam se kam jhooth nahi bola, thanks."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "introduce_yourself",
+      "title": "Introduce yourself to a new classmate",
+      "title_hi": "नए सहपाठी से अपना परिचय दें",
+      "title_hinglish": "Naye classmate se apna intro do",
+      "category": "social",
+      "character": "Arjun",
+      "character_description": {
+        "en": "A new student in your class. He is also shy and is sitting alone near the window.",
+        "hi": "आपकी कक्षा का नया छात्र। वह भी शर्मीला है और खिड़की के पास अकेला बैठा है।",
+        "hinglish": "Aapki class ka naya student. Wo bhi shy hai aur window ke paas akele baitha hai."
+      },
+      "goal": {
+        "en": "Say hello, tell him your name and one thing about yourself, and ask him a question.",
+        "hi": "नमस्ते कहें, अपना नाम और एक बात बताएँ, और उससे एक सवाल पूछें।",
+        "hinglish": "Hello bolo, apna naam aur ek baat batao, aur usse ek sawaal poochho."
+      },
+      "sample_sentence": {
+        "en": "Hi, I am Meera. I sit in the second row. Is this seat taken?",
+        "hi": "हाय, मैं मीरा हूँ। मैं दूसरी कतार में बैठती हूँ। क्या यह जगह खाली है?",
+        "hinglish": "Hi, main Meera hoon. Main second row mein baithti hoon. Yeh seat khali hai?"
+      },
+      "max_turns": 10,
+      "difficulties": {
+        "easy": {
+          "behaviour": {
+            "en": "Friendly and happy that you spoke. Keeps the conversation going.",
+            "hi": "दोस्ताना और खुश कि आपने बात की। बातचीत आगे बढ़ाता है।",
+            "hinglish": "Friendly aur khush ki aapne baat ki. Conversation aage badhata hai."
+          },
+          "replies": {
+            "en": [
+              "Oh, hi. Yes, this seat is free. You can sit here.",
+              "Nice to meet you! I am Arjun. I just joined this week.",
+              "I like your idea. I am also new and do not know many people yet.",
+              "That is cool. Which subject do you like the most?",
+              "I like maths, but I find presentations scary. What about you?",
+              "Really? I would love to join the coding club too. Can we go together?",
+              "Thanks for talking to me. I was sitting here feeling awkward.",
+              "I am glad you came over. Want to share notes after class?",
+              "You are easy to talk to. I was nervous about today.",
+              "Sure! See you in the canteen at lunch. I will save a seat for you."
+            ],
+            "hi": [
+              "ओह, हाय। हाँ, यह जगह खाली है। यहाँ बैठ सकते हो।",
+              "आपसे मिलकर अच्छा लगा! मैं अर्जुन हूँ। मैंने इस हफ्ते ही जॉइन किया है।",
+              "आपका विचार अच्छा है। मैं भी नया हूँ और अभी कई लोगों को नहीं जानता।",
+              "बढ़िया। आपको कौन सा विषय सबसे ज्यादा पसंद है?",
+              "मुझे गणित पसंद है, लेकिन प्रेजेंटेशन से डर लगता है। आपको?",
+              "सच में? मैं भी कोडिंग क्लब जॉइन करना चाहता हूँ। साथ चलें?",
+              "मुझसे बात करने के लिए धन्यवाद। मैं यहाँ अजीब महसूस कर रहा था।",
+              "अच्छा लगा कि आप आए। क्लास के बाद नोट्स शेयर करें?",
+              "आपसे बात करना आसान है। मुझे आज की टेंशन थी।",
+              "ज़रूर! लंच में कैंटीन में मिलते हैं। मैं आपके लिए जगह रखूँगा।"
+            ],
+            "hinglish": [
+              "Oh, hi. Haan, yeh seat free hai. Yahan baith sakte ho.",
+              "Nice to meet you! Main Arjun hoon. Maine is week hi join kiya hai.",
+              "Tumhara idea accha hai. Main bhi naya hoon aur abhi zyada logon ko nahi jaanta.",
+              "Cool. Tumhe kaunsa subject sabse zyada pasand hai?",
+              "Mujhe maths pasand hai, lekin presentations se dar lagta hai. Tumhe?",
+              "Sach mein? Main bhi coding club join karna chahta hoon. Saath chalein?",
+              "Mujhse baat karne ke liye thanks. Main yahan awkward feel kar raha tha.",
+              "Accha laga ki tum aaye. Class ke baad notes share karein?",
+              "Tumse baat karna easy hai. Mujhe aaj ki tension thi.",
+              "Sure! Lunch mein canteen mein milte hain. Main tumhare liye seat rakhunga."
+            ]
+          }
+        },
+        "medium": {
+          "behaviour": {
+            "en": "Polite but shy. Gives short answers and opens up when you ask questions.",
+            "hi": "विनम्र लेकिन शर्मीला। छोटे जवाब देता है और सवाल पूछने पर खुलता है।",
+            "hinglish": "Polite but shy. Chhote answers deta hai aur sawaal poochhne par khulta hai."
+          },
+          "replies": {
+            "en": [
+              "Um, hi. Yeah, you can sit. I am Arjun.",
+              "I joined yesterday. The campus is very big. I got lost twice.",
+              "I am from a small town. I do not know anyone here yet.",
+              "Honestly, I am a bit nervous about talking to new people.",
+              "You are also new? That is a relief. I thought everyone already has friends.",
+              "I like drawing, but I am not good at showing my work to others.",
+              "You ask good questions. No one asked me anything today.",
+              "Which teacher is the strictest? I do not want to make a mistake.",
+              "Okay, I will come to the coding club with you. Just do not leave me alone there.",
+              "Thanks for sitting with me. Lunch together sounds nice."
+            ],
+            "hi": [
+              "अं, हाय। हाँ, बैठ सकते हो। मैं अर्जुन हूँ।",
+              "मैंने कल ही जॉइन किया। कैंपस बहुत बड़ा है। दो बार रास्ता भटक गया।",
+              "मैं एक छोटे शहर से हूँ। यहाँ मैं अभी किसी को नहीं जानता।",
+              "सच कहूँ तो नए लोगों से बात करने में थोड़ी घबराहट होती है।",
+              "आप भी नए हो? राहत मिली। मुझे लगा सबके दोस्त पहले से हैं।",
+              "मुझे ड्राइंग पसंद है, लेकिन अपना काम दूसरों को दिखाने में अच्छा नहीं हूँ।",
+              "आप अच्छे सवाल पूछते हो। आज किसी ने मुझसे कुछ नहीं पूछा।",
+              "सबसे सख्त टीचर कौन हैं? मैं गलती नहीं करना चाहता।",
+              "ठीक है, मैं कोडिंग क्लब तुम्हारे साथ आऊँगा। बस वहाँ अकेला मत छोड़ना।",
+              "मेरे साथ बैठने के लिए धन्यवाद। लंच साथ करना अच्छा लगेगा।"
+            ],
+            "hinglish": [
+              "Um, hi. Haan, baith sakte ho. Main Arjun hoon.",
+              "Maine kal hi join kiya. Campus bahut bada hai. Do baar raasta bhatak gaya.",
+              "Main ek chhote town se hoon. Yahan main abhi kisi ko nahi jaanta.",
+              "Sach kahu toh naye logon se baat karne mein thodi nervousness hoti hai.",
+              "Tum bhi naye ho? Relief mili. Mujhe laga sabke friends pehle se hain.",
+              "Mujhe drawing pasand hai, lekin apna kaam doosron ko dikhane mein accha nahi hoon.",
+              "Tum acche sawaal poochhte ho. Aaj kisi ne mujhse kuch nahi poocha.",
+              "Sabse strict teacher kaun hain? Main galti nahi karna chahta.",
+              "Theek hai, main coding club tumhare saath aaunga. Bas wahan akele mat chhodna.",
+              "Mere saath baithne ke liye thanks. Lunch saath karna accha lagega."
+            ]
+          }
+        },
+        "hard": {
+          "behaviour": {
+            "en": "Closed off and distracted. Replies in one word at first. Opens up slowly if you stay warm and do not push.",
+            "hi": "बंद और ध्यान भटका हुआ। पहले एक शब्द में जवाब देता है। गर्मजोशी से बात करें और दबाव न डालें तो धीरे-धीरे खुलता है।",
+            "hinglish": "Closed off aur distracted. Pehle ek word mein jawab deta hai. Warm raho aur pressure mat dalo to dheere-dheere khulta hai."
+          },
+          "replies": {
+            "en": [
+              "...Hi. Yeah. Seat is free.",
+              "Arjun. I just moved here.",
+              "It is okay. I am not good at talking.",
+              "Why are you asking me so many things?",
+              "...Sorry. That was rude. I am just tired.",
+              "I moved three times in two years. Making friends feels pointless.",
+              "Hmm. You did not leave even when I was cold. That is unusual.",
+              "Fine. I like cricket and I sketch in my free time.",
+              "Okay, maybe I will come to the club. Only if you are there.",
+              "Thanks. I was lonely today. Lunch together sounds okay."
+            ],
+            "hi": [
+              "...हाय। हाँ। जगह खाली है।",
+              "अर्जुन। मैं अभी यहाँ आया हूँ।",
+              "ठीक है। मुझे बात करनी नहीं आती।",
+              "तुम मुझसे इतनी बातें क्यों पूछ रहे हो?",
+              "...सॉरी। बुरा लगा होगा। मैं बस थका हुआ हूँ।",
+              "मैं दो साल में तीन बार शिफ्ट हुआ हूँ। दोस्ती करना बेकार लगता है।",
+              "हम्म। मैं ठंडा था फिर भी तुम नहीं चले गए। यह अलग बात है।",
+              "ठीक है। मुझे क्रिकेट पसंद है और खाली समय में स्केच बनाता हूँ।",
+              "अच्छा, शायद क्लब आऊँगा। तुम वहाँ हो तभी।",
+              "धन्यवाद। आज मैं अकेला था। साथ लंच करना ठीक है।"
+            ],
+            "hinglish": [
+              "...Hi. Haan. Seat free hai.",
+              "Arjun. Main abhi yahan shift hua hoon.",
+              "Theek hai. Mujhe baat karni nahi aati.",
+              "Tum mujhse itni baatein kyun poochh rahe ho?",
+              "...Sorry. Galat laga hoga. Main bas thaka hua hoon.",
+              "Main do saal mein teen baar shift hua hoon. Friendship karna pointless lagta hai.",
+              "Hmm. Main cold tha phir bhi tum nahi gaye. Yeh alag baat hai.",
+              "Theek hai. Mujhe cricket pasand hai aur free time mein sketch banata hoon.",
+              "Accha, shayad club aaunga. Tum wahan ho tabhi.",
+              "Thanks. Aaj main akela tha. Saath lunch karna theek hai."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "interview_practice",
+      "title": "Practice a college interview",
+      "title_hi": "कॉलेज इंटरव्यू का अभ्यास करें",
+      "title_hinglish": "College interview ki practice karo",
+      "category": "speaking",
+      "character": "Ms. Sharma",
+      "character_description": {
+        "en": "An interview panel member for a summer internship. She is professional and fair.",
+        "hi": "समर इंटर्नशिप की इंटरव्यू पैनल सदस्य। वह पेशेवर और निष्पक्ष हैं।",
+        "hinglish": "Summer internship ki interview panel member. Wo professional aur fair hain."
+      },
+      "goal": {
+        "en": "Introduce yourself in three lines, give one example of your work, and ask one question at the end.",
+        "hi": "तीन पंक्तियों में अपना परिचय दें, अपने काम का एक उदाहरण दें, और अंत में एक सवाल पूछें।",
+        "hinglish": "3 lines mein apna intro do, apne kaam ka ek example do, aur end mein ek sawaal poochho."
+      },
+      "sample_sentence": {
+        "en": "Good morning, ma'am. I am Meera, a second-year commerce student. I enjoy organising events.",
+        "hi": "गुड मॉर्निंग, मैम। मैं मीरा हूँ, कॉमर्स की दूसरे साल की छात्रा। मुझे इवेंट आयोजित करना पसंद है।",
+        "hinglish": "Good morning, ma'am. Main Meera hoon, commerce ki second-year student. Mujhe events organise karna pasand hai."
+      },
+      "max_turns": 10,
+      "difficulties": {
+        "easy": {
+          "behaviour": {
+            "en": "Warm and encouraging. Gives you time and asks simple follow-up questions.",
+            "hi": "गर्मजोशी भरी और प्रोत्साहक। समय देती हैं और आसान सवाल पूछती हैं।",
+            "hinglish": "Warm aur encouraging. Time deti hain aur simple follow-up sawaal poochhti hain."
+          },
+          "replies": {
+            "en": [
+              "Good morning. Please have a seat. Tell me a little about yourself.",
+              "Nice to meet you. What made you interested in this internship?",
+              "That is a good start. Can you give me one example from college?",
+              "I like that example. What was your role in the team?",
+              "Good. How do you handle it when a task gets difficult?",
+              "You explained that clearly. What is one skill you want to learn here?",
+              "That is a thoughtful answer. How much time can you give each week?",
+              "You are doing well. Do you have any questions for me?",
+              "Great question. The internship is four weeks, mostly remote, with one campus visit.",
+              "Thank you. You spoke with confidence. We will send the result by Friday."
+            ],
+            "hi": [
+              "गुड मॉर्निंग। कृपया बैठिए। अपने बारे में थोड़ा बताइए।",
+              "आपसे मिलकर अच्छा लगा। इस इंटर्नशिप में आपकी रुचि कैसे हुई?",
+              "अच्छी शुरुआत है। कॉलेज से एक उदाहरण बताइए।",
+              "उदाहरण अच्छा लगा। टीम में आपकी भूमिका क्या थी?",
+              "अच्छा। काम मुश्किल हो जाए तो आप कैसे संभालते हैं?",
+              "आपने साफ समझाया। यहाँ आप कौन सा एक कौशल सीखना चाहते हैं?",
+              "यह सोच-समझकर दिया जवाब है। हर हफ्ते कितना समय दे सकते हैं?",
+              "आप अच्छा कर रहे हैं। क्या आपका मेरे लिए कोई सवाल है?",
+              "बढ़िया सवाल। इंटर्नशिप चार हफ्ते की है, ज्यादातर ऑनलाइन, एक कैंपस विजिट के साथ।",
+              "धन्यवाद। आपने आत्मविश्वास से बात की। नतीजा शुक्रवार तक भेज देंगे।"
+            ],
+            "hinglish": [
+              "Good morning. Please baithiye. Apne baare mein thoda bataiye.",
+              "Nice to meet you. Is internship mein aapki interest kaise hui?",
+              "Acchi shuruaat hai. College se ek example bataiye.",
+              "Example accha laga. Team mein aapka role kya tha?",
+              "Accha. Kaam mushkil ho jaye toh aap kaise handle karte ho?",
+              "Aapne saaf samjhaya. Yahan aap kaunsa ek skill seekhna chahte ho?",
+              "Yeh soch-samajh ke diya jawab hai. Har week kitna time de sakte ho?",
+              "Aap accha kar rahe ho. Kya aapka mere liye koi sawaal hai?",
+              "Badhiya sawaal. Internship 4 week ki hai, mostly remote, ek campus visit ke saath.",
+              "Thank you. Aapne confidence se baat ki. Result Friday tak bhej denge."
+            ]
+          }
+        },
+        "medium": {
+          "behaviour": {
+            "en": "Professional and neutral. Asks follow-up questions and expects specific examples.",
+            "hi": "पेशेवर और निष्पक्ष। गहरे सवाल पूछती हैं और ठोस उदाहरण चाहती हैं।",
+            "hinglish": "Professional aur neutral. Follow-up sawaal poochhti hain aur specific examples chahti hain."
+          },
+          "replies": {
+            "en": [
+              "Good morning. We have five minutes. Introduce yourself and tell me why you applied.",
+              "Okay. But what have you actually done? Give me a specific example.",
+              "What was the hardest part of that project? How did you solve it?",
+              "You said 'we'. What was your own contribution?",
+              "Hmm. And what would you do differently next time?",
+              "You sound unsure. Take a breath and tell me again, in two clear lines.",
+              "Better. Now, tell me about a time you worked with a difficult teammate.",
+              "That is a reasonable answer. Why should we choose you over other students?",
+              "Fine. Do you have any questions about the role?",
+              "You answered clearly, without rushing. We will inform you by email."
+            ],
+            "hi": [
+              "गुड मॉर्निंग। हमारे पास पाँच मिनट हैं। अपना परिचय दीजिए और बताइए कि आपने आवेदन क्यों किया।",
+              "ठीक है। लेकिन आपने असल में क्या किया है? कोई ठोस उदाहरण दीजिए।",
+              "उस प्रोजेक्ट का सबसे मुश्किल हिस्सा क्या था? आपने उसे कैसे सुलझाया?",
+              "आपने कहा 'हमने'। उसमें आपका खुद का योगदान क्या था?",
+              "हम्म। और अगली बार आप क्या अलग करेंगे?",
+              "आप अनिश्चित लग रहे हैं। गहरी साँस लीजिए और दो साफ पंक्तियों में फिर बताइए।",
+              "बेहतर। अब बताइए कि कभी किसी मुश्किल साथी के साथ काम किया हो।",
+              "यह ठीक जवाब है। हम दूसरे छात्रों की जगह आपको क्यों चुनें?",
+              "ठीक है। इस भूमिका के बारे में आपका कोई सवाल है?",
+              "आपने बिना जल्दबाजी के साफ जवाब दिया। हम ईमेल से सूचित करेंगे।"
+            ],
+            "hinglish": [
+              "Good morning. Hamare paas 5 minute hain. Apna intro dijiye aur bataiye aapne apply kyun kiya.",
+              "Theek hai. Lekin aapne actually kya kiya hai? Ek specific example dijiye.",
+              "Us project ka sabse mushkil part kya tha? Aapne use kaise solve kiya?",
+              "Aapne kaha 'humne'. Usme aapka khud ka contribution kya tha?",
+              "Hmm. Aur next time aap kya alag karoge?",
+              "Aap unsure lag rahe ho. Ek deep breath lo aur do clear lines mein phir batao.",
+              "Better. Ab bataiye ki kabhi kisi difficult teammate ke saath kaam kiya ho.",
+              "Yeh theek jawab hai. Hum doosre students ki jagah aapko kyun choose karein?",
+              "Fine. Is role ke baare mein aapka koi sawaal hai?",
+              "Aapne bina jaldi ke saaf jawab diya. Hum email se inform karenge."
+            ]
+          }
+        },
+        "hard": {
+          "behaviour": {
+            "en": "Stern and fast. Interrupts weak answers and challenges you. Respects calm, specific answers.",
+            "hi": "सख्त और तेज। कमजोर जवाबों में टोकती हैं और चुनौती देती हैं। शांत, ठोस जवाबों का सम्मान करती हैं।",
+            "hinglish": "Stern aur fast. Kamzor answers mein tok deti hain aur challenge karti hain. Calm, specific answers ki respect karti hain."
+          },
+          "replies": {
+            "en": [
+              "We are short on time. Skip the lengthy intro. Why are you here?",
+              "That is vague. Give me facts. What did you build or organise?",
+              "You are rambling. Stop. Answer in one sentence.",
+              "I am not convinced. So what? Why does that matter for this role?",
+              "Everyone says they work hard. Give me proof.",
+              "Hmm. You did not panic. Let us try a harder one: tell me about a failure.",
+              "Fine. What did you learn from it? Be specific.",
+              "Better. Now, what is your biggest weakness? And do not say perfectionism.",
+              "Acceptable. Ask me one question about the internship. Make it a good one.",
+              "That was a solid question. You held your ground. We will call you next week."
+            ],
+            "hi": [
+              "समय कम है। लंबा परिचय छोड़िए। आप यहाँ क्यों आए हैं?",
+              "यह अस्पष्ट है। तथ्य दीजिए। आपने क्या बनाया या आयोजित किया?",
+              "आप भटक रहे हैं। रुकिए। एक वाक्य में जवाब दीजिए।",
+              "मैं संतुष्ट नहीं हूँ। तो क्या? इस भूमिका के लिए यह क्यों मायने रखता है?",
+              "सब कहते हैं कि वे मेहनती हैं। सबूत दीजिए।",
+              "हम्म। आप घबराए नहीं। कठिन सवाल: अपनी एक असफलता बताइए।",
+              "ठीक है। उससे आपने क्या सीखा? साफ बताइए।",
+              "बेहतर। अब अपनी सबसे बड़ी कमजोरी बताइए। और 'परफेक्शनिज्म' मत कहिए।",
+              "चलिए। इंटर्नशिप के बारे में एक अच्छा सवाल पूछिए।",
+              "यह ठोस सवाल था। आप अपनी बात पर टिके रहे। अगले हफ्ते कॉल करेंगे।"
+            ],
+            "hinglish": [
+              "Time kam hai. Lamba intro skip karo. Tum yahan kyun aaye ho?",
+              "Yeh vague hai. Facts do. Tumne kya banaya ya organise kiya?",
+              "Tum ramble kar rahe ho. Ruko. Ek sentence mein jawab do.",
+              "Main convinced nahi hoon. Toh kya? Is role ke liye yeh kyun matter karta hai?",
+              "Sab kehte hain ki mehnati hain. Proof do.",
+              "Hmm. Tum panic nahi hue. Ek mushkil sawaal: apni ek failure batao.",
+              "Theek hai. Usse tumne kya seekha? Specific batao.",
+              "Better. Ab apni sabse badi weakness batao. Aur perfectionism mat bolna.",
+              "Chaliye. Internship ke baare mein ek accha sawaal poochho.",
+              "Yeh solid sawaal tha. Tum apni baat par tike rahe. Next week call karenge."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

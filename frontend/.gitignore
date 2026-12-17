@@ -1,0 +1,5 @@
+node_modules
+# dist is committed on purpose: the Docker image and the one-server mode serve it.
+coverage
+.vite
+*.local

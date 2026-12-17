@@ -1,0 +1,24 @@
+{
+  "name": "Saathi – Confidence Coach for Students",
+  "short_name": "Saathi",
+  "description": "Saathi is a self-help confidence practice for students: private journal, small daily challenges, roleplay coach and calm tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f7fd",
+  "theme_color": "#4c86d1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

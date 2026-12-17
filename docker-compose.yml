@@ -1,0 +1,60 @@
+# MindCare local stack: FastAPI + SQLite in one container, React build served by Nginx in another.
+#
+# Usage:
+#   cp .env.example .env    # then fill JWT_SECRET and FERNET_KEY (or run scripts/generate_env.py)
+#   docker compose up --build
+#   open http://localhost:8080
+#
+# The compose file reads JWT_SECRET and FERNET_KEY from the shell or from mindcare/.env.
+# These checks stop the stack with a clear message when a secret is missing.
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      APP_ENV: production
+      DATABASE_URL: sqlite:////data/mindcare.db
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env or the shell. Run python scripts/generate_env.py}
+      FERNET_KEY: ${FERNET_KEY:?Set FERNET_KEY in .env or the shell. Run python scripts/generate_env.py}
+      JWT_EXPIRE_MINUTES: ${JWT_EXPIRE_MINUTES:-10080}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      ENABLE_EMOTION_MODEL: ${ENABLE_EMOTION_MODEL:-false}
+      RATE_LIMIT_ENABLED: ${RATE_LIMIT_ENABLED:-true}
+      # Trust X-Forwarded-For from the Nginx container so rate limits use the real student IP.
+      FORWARDED_ALLOW_IPS: "*"
+    volumes:
+      - mindcare-data:/data
+    ports:
+      # Loopback only: the web service is the public entry point. Docs: http://localhost:8000/docs
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+volumes:
+  mindcare-data:

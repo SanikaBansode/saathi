@@ -1,0 +1,167 @@
+[
+  {
+    "id": "marks",
+    "title": {
+      "en": "Talking about my marks",
+      "hi": "अपने अंकों पर बात करना",
+      "hinglish": "Apne marks par baat karna"
+    },
+    "situation": {
+      "en": "Use this when a result is out and you expect questions at home.",
+      "hi": "जब परिणाम आया हो और घर पर सवाल आने की उम्मीद हो।",
+      "hinglish": "Jab result aa gaya ho aur ghar par sawaal aane ki umeed ho."
+    },
+    "opening": {
+      "en": "Papa, can we talk for five minutes about my result?",
+      "hi": "पापा, मेरे परिणाम पर पाँच मिनट बात कर सकते हैं?",
+      "hinglish": "Papa, mere result par paanch minute baat kar sakte hain?"
+    },
+    "say": {
+      "en": "I got 62 in this test. I am not happy with it either.",
+      "hi": "इस टेस्ट में मुझे 62 मिले। मैं भी इससे खुश नहीं हूँ।",
+      "hinglish": "Is test mein mujhe 62 mile. Main bhi isse khush nahi hoon."
+    },
+    "ask": {
+      "en": "Can we look at what went wrong together, instead of only the number?",
+      "hi": "क्या हम सिर्फ नंबर के बजाय यह देख सकते हैं कि कहाँ गड़बड़ हुई?",
+      "hinglish": "Kya hum sirf number ke bajay ye dekh sakte hain ki kahan gadbad hui?"
+    },
+    "avoid": {
+      "en": "Avoid starting with an excuse. Start with the fact.",
+      "hi": "बहाने से शुरू न करें। तथ्य से शुरू करें।",
+      "hinglish": "Bahane se shuru mat karo. Fact se shuru karo."
+    }
+  },
+  {
+    "id": "compare",
+    "title": {
+      "en": "When I am compared with others",
+      "hi": "जब मेरी तुलना दूसरों से हो",
+      "hinglish": "Jab meri tulna doosron se ho"
+    },
+    "situation": {
+      "en": "Use this when a cousin or neighbour's marks come up again.",
+      "hi": "जब भाई-बहन या पड़ोसी के अंक फिर से आ जाएँ।",
+      "hinglish": "Jab cousin ya padosi ke marks phir se aa jayein."
+    },
+    "opening": {
+      "en": "Mummy, I want to say one thing about the comparison.",
+      "hi": "मम्मी, तुलना के बारे में एक बात कहनी है।",
+      "hinglish": "Mummy, tulna ke baare mein ek baat kehni hai."
+    },
+    "say": {
+      "en": "When I am compared, I feel I am not enough. Then I study less, not more.",
+      "hi": "तुलना होने पर मुझे लगता है कि मैं कम हूँ। फिर मैं कम पढ़ता हूँ, ज़्यादा नहीं।",
+      "hinglish": "Tulna hone par mujhe lagta hai ki main kam hoon. Phir main kam padhta hoon, zyada nahi."
+    },
+    "ask": {
+      "en": "Can you ask me about my own progress instead?",
+      "hi": "क्या आप मेरी अपनी प्रगति के बारे में पूछ सकते हैं?",
+      "hinglish": "Kya aap meri apni progress ke baare mein pooch sakte hain?"
+    },
+    "avoid": {
+      "en": "Avoid blaming. Say how it feels and what you need.",
+      "hi": "इल्ज़ाम न लगाएँ। बताएँ कैसा लगता है और क्या चाहिए।",
+      "hinglish": "Ilzaam mat lagao. Batao kaisa lagta hai aur kya chahiye."
+    }
+  },
+  {
+    "id": "space",
+    "title": {
+      "en": "I need quiet study time",
+      "hi": "मुझे शांत पढ़ाई का समय चाहिए",
+      "hinglish": "Mujhe shaant padhai ka time chahiye"
+    },
+    "situation": {
+      "en": "Use this when the house is noisy during your study hours.",
+      "hi": "जब पढ़ाई के समय घर में शोर हो।",
+      "hinglish": "Jab padhai ke time ghar mein shor ho."
+    },
+    "opening": {
+      "en": "Can I ask for one small change at home?",
+      "hi": "क्या मैं घर में एक छोटा बदलाव माँग सकता/सकती हूँ?",
+      "hinglish": "Kya main ghar mein ek chhota change maang sakta/sakti hoon?"
+    },
+    "say": {
+      "en": "I focus better from 8 to 10 at night. The TV sound breaks my focus.",
+      "hi": "रात 8 से 10 बजे मैं बेहतर पढ़ पाता/पाती हूँ। टीवी की आवाज़ ध्यान तोड़ती है।",
+      "hinglish": "Raat 8 se 10 baje main behtar padh pata/pati hoon. TV ki awaaz dhyan todti hai."
+    },
+    "ask": {
+      "en": "Can the TV volume stay low for those two hours?",
+      "hi": "क्या उन दो घंटों में टीवी की आवाज़ कम रह सकती है?",
+      "hinglish": "Kya un do ghanton mein TV ki awaaz kam rah sakti hai?"
+    },
+    "avoid": {
+      "en": "Ask for one change, not five. Small requests get a yes.",
+      "hi": "एक बदलाव माँगें, पाँच नहीं। छोटी माँग पर हाँ मिलती है।",
+      "hinglish": "Ek change maango, paanch nahi. Chhoti request par haan milti hai."
+    }
+  },
+  {
+    "id": "extra_class",
+    "title": {
+      "en": "Saying no to one more class",
+      "hi": "एक और क्लास के लिए मना करना",
+      "hinglish": "Ek aur class ke liye mana karna"
+    },
+    "situation": {
+      "en": "Use this when extra coaching is added to your week.",
+      "hi": "जब हफ्ते में एक और कोचिंग जुड़ जाए।",
+      "hinglish": "Jab hafte mein ek aur coaching jud jaye."
+    },
+    "opening": {
+      "en": "Can we look at my weekly timetable together?",
+      "hi": "क्या हम मेरा हफ्ते का टाइमटेबल साथ देख सकते हैं?",
+      "hinglish": "Kya hum mera hafte ka timetable saath dekh sakte hain?"
+    },
+    "say": {
+      "en": "I already have three classes. A fourth one leaves no time to revise.",
+      "hi": "मेरी पहले से तीन क्लास हैं। चौथी जोड़ने पर दोहराने का समय नहीं बचेगा।",
+      "hinglish": "Meri pehle se teen class hain. Chauthi judne par revise karne ka time nahi bachega."
+    },
+    "ask": {
+      "en": "Can we try one month without the new class and check my marks?",
+      "hi": "क्या हम एक महीना नई क्लास के बिना चलें और अंक देखें?",
+      "hinglish": "Kya hum ek mahina nayi class ke bina chalein aur marks dekhein?"
+    },
+    "avoid": {
+      "en": "Avoid a flat no. Offer a test period instead.",
+      "hi": "सीधा मना न करें। एक परीक्षण का समय दें।",
+      "hinglish": "Seedha mana mat karo. Ek test period offer karo."
+    }
+  },
+  {
+    "id": "money",
+    "title": {
+      "en": "Money worry at home",
+      "hi": "घर की पैसों की चिंता",
+      "hinglish": "Ghar ki paise ki chinta"
+    },
+    "situation": {
+      "en": "Use this when fees or expenses are discussed and you feel guilty.",
+      "hi": "जब फीस या खर्च की बात हो और आपको अपराधबोध हो।",
+      "hinglish": "Jab fees ya kharch ki baat ho aur aapko guilt ho."
+    },
+    "opening": {
+      "en": "I want to understand our money situation a little.",
+      "hi": "मैं हमारी पैसों की स्थिति थोड़ी समझना चाहता/चाहती हूँ।",
+      "hinglish": "Main hamari paise ki situation thodi samajhna chahta/chahti hoon."
+    },
+    "say": {
+      "en": "When I do not know, I imagine the worst and cannot study.",
+      "hi": "जब मुझे पता नहीं होता, मैं सबसे बुरा सोचता/सोचती हूँ और पढ़ नहीं पाता/पाती।",
+      "hinglish": "Jab mujhe pata nahi hota, main sabse bura sochta/sochti hoon aur padh nahi pata/pati."
+    },
+    "ask": {
+      "en": "Can you tell me what I can do to help, in clear words?",
+      "hi": "क्या आप साफ शब्दों में बता सकते हैं कि मैं क्या मदद कर सकता/सकती हूँ?",
+      "hinglish": "Kya aap saaf shabdon mein bata sakte hain ki main kya help kar sakta/sakti hoon?"
+    },
+    "avoid": {
+      "en": "Avoid guessing the numbers. Ask, then plan one small step.",
+      "hi": "अंदाज़ा न लगाएँ। पूछें, फिर एक छोटा कदम तय करें।",
+      "hinglish": "Andaza mat lagao. Poocho, phir ek chhota step decide karo."
+    }
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "statements": [
+    {
+      "id": "marks",
+      "text": {
+        "en": "Someone at home checks my marks or attendance often.",
+        "hi": "घर पर कोई मेरे अंक या उपस्थिति बार-बार देखता है।",
+        "hinglish": "Ghar par koi mere marks ya attendance baar-baar check karta hai."
+      }
+    },
+    {
+      "id": "compare",
+      "text": {
+        "en": "I am compared with a cousin, neighbour or classmate.",
+        "hi": "मेरी तुलना किसी भाई-बहन, पड़ोसी या सहपाठी से की जाती है।",
+        "hinglish": "Meri tulna kisi cousin, padosi ya classmate se hoti hai."
+      }
+    },
+    {
+      "id": "argue",
+      "text": {
+        "en": "There are arguments or loud talks at home.",
+        "hi": "घर पर बहस या तेज़ बोलचाल होती है।",
+        "hinglish": "Ghar par bahas ya tez bolchal hoti hai."
+      }
+    },
+    {
+      "id": "money",
+      "text": {
+        "en": "Money worries at home stay on my mind.",
+        "hi": "घर की पैसों की चिंता मेरे मन में बनी रहती है।",
+        "hinglish": "Ghar ki paise ki chinta mere mann mein rehti hai."
+      }
+    }
+  ],
+  "bands": {
+    "low": {
+      "max": 8,
+      "title": {
+        "en": "Home feels mostly steady",
+        "hi": "घर ज़्यादातर ठीक लगता है",
+        "hinglish": "Ghar zyadatar theek lagta hai"
+      },
+      "tips": [
+        {
+          "en": "Keep one small habit that is only yours, like a walk or a song.",
+          "hi": "एक छोटी आदत अपनी रखें, जैसे टहलना या एक गाना।",
+          "hinglish": "Ek chhoti aadat apni rakho, jaise walk ya ek gaana."
+        },
+        {
+          "en": "Say one clear thing at home this week, even if it is small.",
+          "hi": "इस हफ्ते घर पर एक साफ बात कहें, चाहे छोटी हो।",
+          "hinglish": "Is hafte ghar par ek saaf baat kaho, chhoti ho to bhi."
+        },
+        {
+          "en": "Notice what already works at home and keep it going.",
+          "hi": "घर पर जो अच्छा चल रहा है उसे पहचानें और जारी रखें।",
+          "hinglish": "Ghar par jo accha chal raha hai use pehchano aur jaari rakho."
+        }
+      ]
+    },
+    "medium": {
+      "max": 14,
+      "title": {
+        "en": "Some pressure at home",
+        "hi": "घर पर कुछ दबाव है",
+        "hinglish": "Ghar par kuch pressure hai"
+      },
+      "tips": [
+        {
+          "en": "Pick one talk script below and practise it once in roleplay.",
+          "hi": "नीचे से एक बातचीत का तरीका चुनें और रोलप्ले में एक बार अभ्यास करें।",
+          "hinglish": "Neeche se ek baat karne ka tareeka chuno aur roleplay mein ek baar practice karo."
+        },
+        {
+          "en": "Choose a calm time to talk, not the middle of an argument.",
+          "hi": "बात के लिए शांत समय चुनें, बहस के बीच में नहीं।",
+          "hinglish": "Baat ke liye shaant time chuno, bahas ke beech mein nahi."
+        },
+        {
+          "en": "Keep one hour a day that is only for your study or rest.",
+          "hi": "दिन में एक घंटा सिर्फ अपनी पढ़ाई या आराम के लिए रखें।",
+          "hinglish": "Din mein ek ghanta sirf apni padhai ya aaram ke liye rakho."
+        }
+      ]
+    },
+    "high": {
+      "max": 20,
+      "title": {
+        "en": "Home feels heavy right now",
+        "hi": "घर अभी भारी लगता है",
+        "hinglish": "Ghar abhi bhaari lagta hai"
+      },
+      "tips": [
+        {
+          "en": "Tell one trusted person outside home how things are, like a friend or teacher.",
+          "hi": "घर के बाहर किसी भरोसेमंद व्यक्ति को बताएँ, जैसे दोस्त या टीचर।",
+          "hinglish": "Ghar ke bahar kisi bharose wale insaan ko batao, jaise dost ya teacher."
+        },
+        {
+          "en": "Use the calm tools after a hard talk, before you study.",
+          "hi": "कठिन बात के बाद पढ़ाई से पहले शांति के टूल इस्तेमाल करें।",
+          "hinglish": "Mushkil baat ke baad padhai se pehle calm tools use karo."
+        },
+        {
+          "en": "If home feels unsafe, call Tele-MANAS at 14416 or go to your college counsellor.",
+          "hi": "अगर घर असुरक्षित लगे, तो Tele-MANAS 14416 पर कॉल करें या कॉलेज काउंसलर के पास जाएँ।",
+          "hinglish": "Agar ghar unsafe lage, to Tele-MANAS 14416 par call karo ya college counsellor ke paas jao."
+        }
+      ]
+    }
+  }
+}

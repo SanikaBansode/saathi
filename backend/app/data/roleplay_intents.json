@@ -1,0 +1,122 @@
+{
+  "shared": {
+    "unclear": {
+      "en": [
+        "Sorry, I did not understand that. Can you write one clear sentence?",
+        "I still did not get it. Take a breath and try a short sentence."
+      ],
+      "hi": [
+        "माफ़ कीजिए, मैं समझा/समझी नहीं। क्या आप एक साफ वाक्य में लिख सकते हैं?",
+        "अभी भी समझ नहीं आया। एक धीमी साँस लें और छोटा वाक्य लिखकर देखें।"
+      ],
+      "hinglish": [
+        "Sorry, mujhe samajh nahi aaya. Ek clear sentence mein likh sakte ho?",
+        "Abhi bhi samajh nahi aaya. Ek slow breath lo aur chhota sentence likhkar try karo."
+      ]
+    },
+    "greeting": {
+      "en": ["Hi! I am listening. Go ahead."],
+      "hi": ["नमस्ते! मैं सुन रहा/रही हूँ। आगे बोलिए।"],
+      "hinglish": ["Hi! Main sun raha/rahi hoon. Aage bolo."]
+    },
+    "thanks": {
+      "en": ["You're welcome. I am here to listen."],
+      "hi": ["कोई बात नहीं। मैं सुनने के लिए यहाँ हूँ।"],
+      "hinglish": ["Koi baat nahi. Main sunne ke liye yahan hoon."]
+    },
+    "sorry": {
+      "en": ["It is okay. Take your time."],
+      "hi": ["कोई बात नहीं। आराम से बोलिए।"],
+      "hinglish": ["Koi baat nahi. Aaram se bolo."]
+    },
+    "agree": {
+      "en": ["Thank you. That helps. What else would you like to say?"],
+      "hi": ["धन्यवाद। इससे मदद मिली। और क्या कहना चाहेंगे?"],
+      "hinglish": ["Thank you. Isse help mili. Aur kya kehna chahoge?"]
+    },
+    "question": {
+      "en": [
+        "Good question. I want to understand your side too. Can you tell me more about what you mean?",
+        "That is fair to ask. Let us talk about it. What answer were you expecting?"
+      ],
+      "hi": [
+        "अच्छा सवाल है। मैं आपकी बात भी समझना चाहता/चाहती हूँ। ज़रा और बताइए कि आपका क्या मतलब है?",
+        "यह पूछना जायज़ है। चलिए इस पर बात करते हैं। आप क्या जवाब सुनना चाहते थे?"
+      ],
+      "hinglish": [
+        "Achha sawaal hai. Main tumhari baat bhi samajhna chahta/chahti hoon. Thoda aur batao ki tumhara kya matlab hai?",
+        "Yeh poochhna fair hai. Chaliye is par baat karte hain. Tum kya jawab sunna chahte the?"
+      ]
+    }
+  },
+  "scenarios": {
+    "parents_course_choice": {
+      "greeting": {
+        "en": ["Hello beta. Come, sit with me. What is on your mind?"],
+        "hi": ["नमस्ते बेटा। आओ, मेरे पास बैठो। क्या बात है?"],
+        "hinglish": ["Hello beta. Aao, mere paas baitho. Kya baat hai?"]
+      },
+      "agree": {
+        "en": ["Good. I am listening. Tell me more about your plan."],
+        "hi": ["अच्छा। मैं सुन रहा हूँ। अपनी योजना के बारे में और बताओ।"],
+        "hinglish": ["Achha. Main sun raha hoon. Apne plan ke baare mein aur batao."]
+      },
+      "question": {
+        "en": ["I ask because I worry about your future. I want a path that is safe for you."],
+        "hi": ["मैं इसलिए पूछता हूँ कि मुझे तुम्हारे भविष्य की चिंता है। मैं तुम्हारे लिए सुरक्षित रास्ता चाहता हूँ।"],
+        "hinglish": ["Main isliye poochhta hoon kyunki mujhe tumhare future ki chinta hai. Main tumhare liye safe raasta chahta hoon."]
+      }
+    },
+    "say_no_to_friend": {
+      "greeting": {
+        "en": ["Hey yaar! What's up? Are you free right now?"],
+        "hi": ["अरे यार! क्या चल रहा है? अभी फ्री हो?"],
+        "hinglish": ["Hey yaar! Kya chal raha hai? Abhi free ho?"]
+      },
+      "agree": {
+        "en": ["Really? Thank you yaar! You are a lifesaver. I owe you one."],
+        "hi": ["सच में? थैंक्स यार! तुमने तो बचा लिया। मेरा एक काम बाकी रहेगा।"],
+        "hinglish": ["Sach mein? Thank you yaar! Tumne toh bacha liya. Ek favour main bhi karungi/karunga."]
+      },
+      "question": {
+        "en": ["I am asking because I have to submit it tomorrow. I am stressed, and you are good at this."],
+        "hi": ["मैं इसलिए पूछ रही हूँ कि कल जमा करना है। मैं टेंशन में हूँ और यह काम तुम्हें अच्छा आता है।"],
+        "hinglish": ["Main isliye poochh rahi hoon kyunki kal submit karna hai. Main tension mein hoon aur yeh kaam tumhe achha aata hai."]
+      }
+    },
+    "introduce_yourself": {
+      "greeting": {
+        "en": ["Hey! I don't think we have met. I am Arjun."],
+        "hi": ["अरे! लगता है हम मिले नहीं। मैं अर्जुन हूँ।"],
+        "hinglish": ["Hey! Lagta hai hum mile nahi. Main Arjun hoon."]
+      },
+      "agree": {
+        "en": ["Nice! So tell me, what do you do when you are not in class?"],
+        "hi": ["बढ़िया! तो बताओ, क्लास के बाद तुम क्या करते हो?"],
+        "hinglish": ["Nice! Toh batao, class ke baad tum kya karte ho?"]
+      },
+      "question": {
+        "en": ["I am Arjun, from the economics batch. I like badminton. What about you?"],
+        "hi": ["मैं अर्जुन हूँ, इकोनॉमिक्स बैच से। मुझे बैडमिंटन पसंद है। और तुम?"],
+        "hinglish": ["Main Arjun hoon, economics batch se. Mujhe badminton pasand hai. Aur tum?"]
+      }
+    },
+    "interview_practice": {
+      "greeting": {
+        "en": ["Good morning. Please have a seat. We can start when you are ready."],
+        "hi": ["सुप्रभात। कृपया बैठिए। जब आप तैयार हों हम शुरू कर सकते हैं।"],
+        "hinglish": ["Good morning. Please baithiye. Jab aap ready ho hum shuru kar sakte hain."]
+      },
+      "agree": {
+        "en": ["Good. Let us go a little deeper. Tell me about a time you worked in a team."],
+        "hi": ["अच्छा। थोड़ा और गहराई में जाएँ। बताइए, कभी टीम में काम किया है?"],
+        "hinglish": ["Achha. Thoda aur depth mein chalte hain. Batao, kabhi team mein kaam kiya hai?"]
+      },
+      "question": {
+        "en": ["That is a fair question. I want to see how you think and how you explain your ideas."],
+        "hi": ["यह उचित सवाल है। मैं देखना चाहती हूँ कि आप कैसे सोचते हैं और अपनी बात कैसे समझाते हैं।"],
+        "hinglish": ["Yeh fair sawaal hai. Main dekhna chahti hoon ki aap kaise sochte ho aur apni baat kaise samjhate ho."]
+      }
+    }
+  }
+}

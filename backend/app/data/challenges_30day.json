@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1, "day": 1, "level": 1, "category": "private", "points": 10, "easier_id": null,
+    "title": "Write three lines about how you feel",
+    "title_hi": "आप कैसा महसूस कर रहे हैं, इस पर तीन पंक्तियाँ लिखें",
+    "title_hinglish": "Aap kaisa feel kar rahe ho, is par 3 lines likho",
+    "description": "Open the private journal and write three honest lines. No one else will read them.",
+    "description_hi": "निजी जर्नल खोलें और तीन सच्ची पंक्तियाँ लिखें। इन्हें आपके अलावा कोई नहीं पढ़ेगा।",
+    "description_hinglish": "Private journal kholo aur 3 sachhi lines likho. Inhe aapke alawa koi nahi padhega."
+  },
+  {
+    "id": 2, "day": 2, "level": 1, "category": "calm", "points": 10, "easier_id": 1,
+    "title": "Do four rounds of box breathing",
+    "title_hi": "बॉक्स ब्रीदिंग के चार राउंड करें",
+    "title_hinglish": "Box breathing ke 4 round karo",
+    "description": "Go to Calm and complete four rounds of 4-4-4-4 breathing. Sit somewhere quiet if you can.",
+    "description_hi": "कैल्म सेक्शन में जाएँ और 4-4-4-4 ब्रीदिंग के चार राउंड पूरे करें। हो सके तो शांत जगह पर बैठें।",
+    "description_hinglish": "Calm section mein jao aur 4-4-4-4 breathing ke 4 round poore karo. Ho sake to shaant jagah par baitho."
+  },
+  {
+    "id": 3, "day": 3, "level": 1, "category": "private", "points": 10, "easier_id": 1,
+    "title": "Write three things you are grateful for",
+    "title_hi": "तीन चीज़ें लिखें जिनके लिए आप आभारी हैं",
+    "title_hinglish": "3 cheezein likho jin ke liye aap grateful ho",
+    "description": "Small things count: a meal, a friend, sunshine, a song. Write three in the journal or Calm gratitude notes.",
+    "description_hi": "छोटी चीज़ें भी मायने रखती हैं: खाना, दोस्त, धूप या कोई गाना। तीन चीज़ें जर्नल या कैल्म के ग्रैटिट्यूड नोट्स में लिखें।",
+    "description_hinglish": "Chhoti cheezein bhi count karti hain: khana, dost, dhoop ya koi gaana. 3 cheezein journal ya Calm gratitude notes mein likho."
+  },
+  {
+    "id": 4, "day": 4, "level": 1, "category": "connection", "points": 15, "easier_id": 1,
+    "title": "Smile at one person",
+    "title_hi": "किसी एक व्यक्ति को देखकर मुस्कुराएँ",
+    "title_hinglish": "Kisi ek insaan ko dekh kar smile karo",
+    "description": "Smile at one person you pass today: a classmate, a guard, a canteen worker. A small smile is enough.",
+    "description_hi": "आज सामने से गुज़रने वाले एक व्यक्ति को देखकर मुस्कुराएँ: सहपाठी, गार्ड या कैंटीन का कोई कर्मचारी। छोटी सी मुस्कान भी काफी है।",
+    "description_hinglish": "Aaj saamne se guzarne wale ek insaan ko dekh kar smile karo: classmate, guard ya canteen worker. Chhoti si smile bhi kaafi hai."
+  },
+  {
+    "id": 5, "day": 5, "level": 1, "category": "private", "points": 10, "easier_id": 3,
+    "title": "Write one kind sentence to yourself",
+    "title_hi": "खुद के लिए एक दयालु वाक्य लिखें",
+    "title_hinglish": "Khud ke liye ek kind line likho",
+    "description": "Write one sentence you would say to a good friend, and say it to yourself in the journal.",
+    "description_hi": "एक ऐसा वाक्य लिखें जो आप एक अच्छे दोस्त से कहते, और उसे जर्नल में खुद से कहें।",
+    "description_hinglish": "Ek aisi line likho jo aap ek acche dost se kehte, aur use journal mein khud se kaho."
+  },
+  {
+    "id": 6, "day": 6, "level": 1, "category": "calm", "points": 10, "easier_id": 2,
+    "title": "Take a two-minute slow breath break",
+    "title_hi": "दो मिनट का धीमा श्वास ब्रेक लें",
+    "title_hinglish": "2 minute ka slow breathing break lo",
+    "description": "Use the one-minute box-breathing timer twice, or the relaxation timer for two minutes. Let your shoulders drop.",
+    "description_hi": "एक मिनट का बॉक्स-ब्रीदिंग टाइमर दो बार चलाएँ, या रिलैक्सेशन टाइमर दो मिनट के लिए चलाएँ। कंधे ढीले छोड़ दें।",
+    "description_hinglish": "1 minute ka box-breathing timer 2 baar chalao, ya relaxation timer 2 minute ke liye chalao. Kandhe relax chhod do."
+  },
+  {
+    "id": 7, "day": 7, "level": 2, "category": "reflection", "points": 15, "easier_id": 5,
+    "title": "Week 1 reflection: notice one small win",
+    "title_hi": "सप्ताह 1 की समीक्षा: एक छोटी जीत पहचानें",
+    "title_hinglish": "Week 1 reflection: ek chhoti win notice karo",
+    "description": "Write one thing you did this week that took a little courage. It can be very small.",
+    "description_hi": "इस सप्ताह आपने जो एक काम थोड़ी हिम्मत से किया, उसके बारे में लिखें। वह बहुत छोटा भी हो सकता है।",
+    "description_hinglish": "Is week aapne jo ek kaam thodi himmat se kiya, uske baare mein likho. Wo bahut chhota bhi ho sakta hai."
+  },
+  {
+    "id": 8, "day": 8, "level": 2, "category": "connection", "points": 15, "easier_id": 4,
+    "title": "Thank someone who helped you",
+    "title_hi": "जिसने आपकी मदद की, उसका धन्यवाद करें",
+    "title_hinglish": "Jisne aapki madad ki, uska thank you kaho",
+    "description": "Say a clear thank you to one person: a friend, a teacher, a sibling, or a staff member. You can send a short message too.",
+    "description_hi": "किसी एक व्यक्ति को साफ़ शब्दों में धन्यवाद कहें: दोस्त, शिक्षक, भाई-बहन या कर्मचारी। छोटा संदेश भी भेज सकते हैं।",
+    "description_hinglish": "Kisi ek insaan ko saaf shabdon mein thank you kaho: dost, teacher, sibling ya staff member. Chhota message bhi bhej sakte ho."
+  },
+  {
+    "id": 9, "day": 9, "level": 2, "category": "connection", "points": 15, "easier_id": 8,
+    "title": "Ask a classmate for the time or a pen",
+    "title_hi": "सहपाठी से समय या पेन माँगें",
+    "title_hinglish": "Classmate se time ya pen maango",
+    "description": "Ask one simple question to a classmate near you. A short 'Can I borrow a pen?' or 'What time is it?' is enough.",
+    "description_hi": "पास बैठे सहपाठी से एक आसान सवाल पूछें। छोटा सा 'क्या मैं पेन ले सकता/सकती हूँ?' या 'कितने बजे हैं?' काफी है।",
+    "description_hinglish": "Paas baithe classmate se ek simple sawaal poochho. Chhota sa 'Can I borrow a pen?' ya 'What time is it?' kaafi hai."
+  },
+  {
+    "id": 10, "day": 10, "level": 2, "category": "connection", "points": 20, "easier_id": 8,
+    "title": "Give one simple compliment",
+    "title_hi": "एक सच्ची तारीफ़ करें",
+    "title_hinglish": "Ek genuine compliment do",
+    "description": "Compliment one person about something real: their notes, their presentation, their helpful nature.",
+    "description_hi": "किसी एक व्यक्ति की किसी सच्ची बात की तारीफ़ करें: उसके नोट्स, प्रेज़ेंटेशन या मदद करने की आदत।",
+    "description_hinglish": "Kisi ek insaan ki koi genuine baat ki tareef karo: uske notes, presentation ya helpful nature."
+  },
+  {
+    "id": 11, "day": 11, "level": 2, "category": "connection", "points": 20, "easier_id": 9,
+    "title": "Ask a friend to walk with you to class",
+    "title_hi": "किसी दोस्त से साथ क्लास चलने को कहें",
+    "title_hinglish": "Kisi dost ko saath class chalne ke liye bolo",
+    "description": "Ask one friend or classmate to walk with you to the next class or to the canteen. A simple invitation is enough.",
+    "description_hi": "किसी एक दोस्त या सहपाठी से अगली क्लास या कैंटीन तक साथ चलने को कहें। आसान सा न्योता काफी है।",
+    "description_hinglish": "Kisi ek dost ya classmate ko agali class ya canteen tak saath chalne ke liye bolo. Simple invitation kaafi hai."
+  },
+  {
+    "id": 12, "day": 12, "level": 3, "category": "connection", "points": 15, "easier_id": 4,
+    "title": "Say good morning to a neighbour or guard",
+    "title_hi": "पड़ोसी या गार्ड को गुड मॉर्निंग कहें",
+    "title_hinglish": "Padosi ya guard ko good morning bolo",
+    "description": "Greet one person you see every day but have never spoken to. Keep walking after your greeting.",
+    "description_hi": "रोज़ दिखने वाले एक व्यक्ति को अभिवादन करें जिससे आपने कभी बात नहीं की। अभिवादन के बाद आगे बढ़ते रहें।",
+    "description_hinglish": "Roz dikhne wale ek insaan ko greet karo jisse aapne kabhi baat nahi ki. Greeting ke baad aage badh jaao."
+  },
+  {
+    "id": 13, "day": 13, "level": 3, "category": "connection", "points": 15, "easier_id": 8,
+    "title": "Reply to a class group message",
+    "title_hi": "क्लास ग्रुप के संदेश का जवाब दें",
+    "title_hinglish": "Class group message ka reply karo",
+    "description": "Send one helpful reply in a class or club group: answer a question, share a link, or say 'I can help'.",
+    "description_hi": "क्लास या क्लब ग्रुप में एक उपयोगी जवाब भेजें: कोई सवाल का जवाब दें, लिंक साझा करें या कहें 'मैं मदद कर सकता/सकती हूँ'।",
+    "description_hinglish": "Class ya club group mein ek helpful reply bhejo: koi sawaal ka jawab do, link share karo ya kaho 'I can help'."
+  },
+  {
+    "id": 14, "day": 14, "level": 3, "category": "reflection", "points": 20, "easier_id": 10,
+    "title": "Week 2 reflection: share one thing you learned",
+    "title_hi": "सप्ताह 2 की समीक्षा: सीखी एक बात साझा करें",
+    "title_hinglish": "Week 2 reflection: seekhi ek baat share karo",
+    "description": "Tell a friend or write in your journal one thing you learned about yourself this week.",
+    "description_hi": "किसी दोस्त को बताएँ या जर्नल में लिखें कि इस सप्ताह आपने अपने बारे में एक क्या सीखा।",
+    "description_hinglish": "Kisi dost ko batao ya journal mein likho ki is week aapne apne baare mein ek kya seekha."
+  },
+  {
+    "id": 15, "day": 15, "level": 3, "category": "speaking", "points": 20, "easier_id": 9,
+    "title": "Ask a teacher one question",
+    "title_hi": "शिक्षक से एक सवाल पूछें",
+    "title_hinglish": "Teacher se ek sawaal poochho",
+    "description": "Ask one teacher a question about the lesson, an assignment, or the next class. You can ask after class or by message.",
+    "description_hi": "किसी एक शिक्षक से पाठ, असाइनमेंट या अगली क्लास के बारे में एक सवाल पूछें। क्लास के बाद या संदेश से पूछ सकते हैं।",
+    "description_hinglish": "Kisi ek teacher se lesson, assignment ya next class ke baare mein ek sawaal poochho. Class ke baad ya message se bhi pooch sakte ho."
+  },
+  {
+    "id": 16, "day": 16, "level": 3, "category": "boundaries", "points": 20, "easier_id": 10,
+    "title": "Say a polite no to a small request",
+    "title_hi": "छोटे अनुरोध को विनम्रता से ना कहें",
+    "title_hinglish": "Chhote request ko politely no bolo",
+    "description": "Say no to one small request that you do not want to do, like sharing notes when you are busy. Try: 'I can't right now, maybe later.'",
+    "description_hi": "एक छोटे अनुरोध को विनम्रता से ना कहें जो आप नहीं करना चाहते, जैसे व्यस्त होने पर नोट्स देना। कहें: 'अभी नहीं, शायद बाद में।'",
+    "description_hinglish": "Ek chhote request ko politely no bolo jo aap nahi karna chahte, jaise busy hone par notes share karna. Kaho: 'Abhi nahi, maybe later.'"
+  },
+  {
+    "id": 17, "day": 17, "level": 3, "category": "speaking", "points": 25, "easier_id": 13,
+    "title": "Share one opinion in a small group",
+    "title_hi": "छोटे समूह में एक राय रखें",
+    "title_hinglish": "Chhote group mein ek opinion share karo",
+    "description": "In a group of two or three friends, share your view on one simple topic: a film, a class, or food.",
+    "description_hi": "दो-तीन दोस्तों के समूह में किसी आसान विषय पर अपनी राय रखें: कोई फिल्म, क्लास या खाना।",
+    "description_hinglish": "Do-teen doston ke group mein kisi simple topic par apni opinion share karo: koi film, class ya khana."
+  },
+  {
+    "id": 18, "day": 18, "level": 3, "category": "speaking", "points": 20, "easier_id": 15,
+    "title": "Ask for extra time politely",
+    "title_hi": "विनम्रता से काम के लिए और समय माँगें",
+    "title_hinglish": "Politely extra time maango",
+    "description": "If a task is tight, ask a teacher or group leader for one or two extra days. Explain your reason in one short sentence.",
+    "description_hi": "अगर कोई काम का समय तंग है, तो शिक्षक या ग्रुप लीडर से एक-दो दिन और माँगें। कारण एक छोटे वाक्य में बताएँ।",
+    "description_hinglish": "Agar koi kaam ka time tight hai, to teacher ya group leader se 1-2 din extra maango. Reason ek chhoti line mein batao."
+  },
+  {
+    "id": 19, "day": 19, "level": 3, "category": "connection", "points": 25, "easier_id": 11,
+    "title": "Join a club meeting and say hello",
+    "title_hi": "क्लब मीटिंग में शामिल हों और हैलो कहें",
+    "title_hinglish": "Club meeting join karo aur hello bolo",
+    "description": "Attend one club, sports, or cultural meeting. Say hello to at least one person there.",
+    "description_hi": "किसी एक क्लब, खेल या सांस्कृतिक मीटिंग में शामिल हों। वहाँ कम से कम एक व्यक्ति को हैलो कहें।",
+    "description_hinglish": "Kisi ek club, sports ya cultural meeting mein jao. Wahan kam se kam ek insaan ko hello bolo."
+  },
+  {
+    "id": 20, "day": 20, "level": 4, "category": "speaking", "points": 25, "easier_id": 17,
+    "title": "Speak one full sentence in a group discussion",
+    "title_hi": "ग्रुप डिस्कशन में एक पूरा वाक्य बोलें",
+    "title_hinglish": "Group discussion mein ek poori line bolo",
+    "description": "In a group discussion or team meeting, say one full sentence. You can start with 'I agree with that because...'.",
+    "description_hi": "किसी ग्रुप डिस्कशन या टीम मीटिंग में एक पूरा वाक्य बोलें। शुरुआत करें: 'मैं इससे सहमत हूँ क्योंकि...'।",
+    "description_hinglish": "Kisi group discussion ya team meeting mein ek poori line bolo. Shuruaat karo: 'I agree with that because...'."
+  },
+  {
+    "id": 21, "day": 21, "level": 4, "category": "reflection", "points": 25, "easier_id": 14,
+    "title": "Week 3 reflection: tell a friend what you are proud of",
+    "title_hi": "सप्ताह 3 की समीक्षा: दोस्त को बताएँ कि आपको किस बात पर गर्व है",
+    "title_hinglish": "Week 3 reflection: dost ko batao kis baat par proud ho",
+    "description": "Tell one friend or write in your journal about one thing you did this week that you are proud of.",
+    "description_hi": "किसी एक दोस्त को बताएँ या जर्नल में लिखें कि इस सप्ताह आपने कौन सा काम किया जिस पर आपको गर्व है।",
+    "description_hinglish": "Kisi ek dost ko batao ya journal mein likho ki is week aapne kaunsa kaam kiya jis par aapko proud hai."
+  },
+  {
+    "id": 22, "day": 22, "level": 4, "category": "connection", "points": 25, "easier_id": 11,
+    "title": "Introduce yourself to a new classmate",
+    "title_hi": "नए सहपाठी से अपना परिचय दें",
+    "title_hinglish": "Naye classmate se apna intro do",
+    "description": "Say hello and introduce yourself to one classmate you have not spoken to. Try: 'Hi, I'm ___. Which school are you from?'",
+    "description_hi": "एक ऐसे सहपाठी को हैलो कहें और अपना परिचय दें जिससे आपने बात नहीं की। कहें: 'हाय, मैं ___। तुम किस स्कूल से हो?'",
+    "description_hinglish": "Ek aise classmate ko hello bolo aur intro do jisse aapne baat nahi ki. Try karo: 'Hi, main ___. Tum kis school se ho?'"
+  },
+  {
+    "id": 23, "day": 23, "level": 4, "category": "speaking", "points": 25, "easier_id": 15,
+    "title": "Ask a senior or teacher for advice",
+    "title_hi": "सीनियर या शिक्षक से सलाह लें",
+    "title_hinglish": "Senior ya teacher se advice lo",
+    "description": "Ask one senior, teacher, or placement mentor for advice on one thing you want to improve.",
+    "description_hi": "किसी एक सीनियर, शिक्षक या प्लेसमेंट मेंटर से उस एक चीज़ पर सलाह लें जिसे आप सुधारना चाहते हैं।",
+    "description_hinglish": "Kisi ek senior, teacher ya placement mentor se us ek cheez par advice lo jise aap improve karna chahte ho."
+  },
+  {
+    "id": 24, "day": 24, "level": 4, "category": "speaking", "points": 30, "easier_id": 20,
+    "title": "Speak one line in class",
+    "title_hi": "क्लास में एक पंक्ति बोलें",
+    "title_hinglish": "Class mein ek line bolo",
+    "description": "Say one line in class: answer a question, read a point, or share an example. One clear sentence is the goal.",
+    "description_hi": "क्लास में एक पंक्ति बोलें: सवाल का जवाब दें, कोई बिंदु पढ़ें या उदाहरण दें। लक्ष्य है एक साफ़ वाक्य।",
+    "description_hinglish": "Class mein ek line bolo: koi sawaal ka jawab do, point read karo ya example do. Goal hai ek clear sentence."
+  },
+  {
+    "id": 25, "day": 25, "level": 4, "category": "family", "points": 25, "easier_id": 15,
+    "title": "Practice a parent conversation in Roleplay Coach",
+    "title_hi": "रोलप्ले कोच में माता-पिता से बातचीत का अभ्यास करें",
+    "title_hinglish": "Roleplay Coach mein parents conversation practice karo",
+    "description": "Open Roleplay Coach and complete one 'Talking to parents about your course choice' session. End it and read your feedback.",
+    "description_hi": "रोलप्ले कोच खोलें और 'माता-पिता से कोर्स की पसंद पर बात' वाला एक सेशन पूरा करें। सेशन खत्म करके अपना फ़ीडबैक पढ़ें।",
+    "description_hinglish": "Roleplay Coach kholo aur 'Parents se course choice' wala ek session poora karo. Session end karke apna feedback padho."
+  },
+  {
+    "id": 26, "day": 26, "level": 5, "category": "boundaries", "points": 30, "easier_id": 16,
+    "title": "Say a polite no to a friend, in person",
+    "title_hi": "दोस्त को सामने से विनम्रता से ना कहें",
+    "title_hinglish": "Dost ko in person politely no bolo",
+    "description": "When a friend asks for something you cannot do, say a calm no in person. Offer another option if you want: 'Not today, but I can help on Sunday.'",
+    "description_hi": "जब कोई दोस्त ऐसा काम कहें जो आप नहीं कर सकते, तो सामने से शांति से ना कहें। चाहें तो विकल्प दें: 'आज नहीं, लेकिन रविवार को मदद कर सकता/सकती हूँ।'",
+    "description_hinglish": "Jab koi dost aisa kaam kahe jo aap nahi kar sakte, to in person shaanti se no bolo. Chaho to option do: 'Aaj nahi, but Sunday ko help kar sakta/sakti hoon.'"
+  },
+  {
+    "id": 27, "day": 27, "level": 5, "category": "speaking", "points": 35, "easier_id": 20,
+    "title": "Share a different view respectfully in class",
+    "title_hi": "क्लास में सम्मान से अलग राय रखें",
+    "title_hinglish": "Class mein respectfully alag opinion rakho",
+    "description": "If you see things differently in a class discussion, say one respectful sentence: 'I see it a little differently because...'.",
+    "description_hi": "क्लास चर्चा में अगर आपकी राय अलग है, तो एक सम्मानजनक वाक्य कहें: 'मैं इसे थोड़ा अलग देखता/देखती हूँ क्योंकि...'।",
+    "description_hinglish": "Class discussion mein agar aapki opinion alag hai, to ek respectful line bolo: 'I see it a little differently because...'."
+  },
+  {
+    "id": 28, "day": 28, "level": 5, "category": "connection", "points": 35, "easier_id": 19,
+    "title": "Join a study group and add one idea",
+    "title_hi": "स्टडी ग्रुप में शामिल हों और एक विचार जोड़ें",
+    "title_hinglish": "Study group join karo aur ek idea do",
+    "description": "Study with two or more classmates. Share one idea, question, or resource with the group.",
+    "description_hi": "दो या अधिक सहपाठियों के साथ पढ़ाई करें। समूह के साथ एक विचार, सवाल या संसाधन साझा करें।",
+    "description_hinglish": "Do ya zyada classmates ke saath padhai karo. Group ke saath ek idea, sawaal ya resource share karo."
+  },
+  {
+    "id": 29, "day": 29, "level": 5, "category": "family", "points": 35, "easier_id": 25,
+    "title": "Talk to a parent about a choice you want to make",
+    "title_hi": "अपनी पसंद के बारे में माता-पिता से बात करें",
+    "title_hinglish": "Apni choice ke baare mein parent se baat karo",
+    "description": "Have a short, calm talk with a parent or guardian about one choice you want to make. Use two reasons and listen to their view.",
+    "description_hi": "अपनी एक पसंद के बारे में माता-पिता या अभिभावक से छोटी, शांत बात करें। दो कारण बताएँ और उनकी राय भी सुनें।",
+    "description_hinglish": "Apni ek choice ke baare mein parent ya guardian se chhoti, shaant baat karo. Do reasons batao aur unki view bhi suno."
+  },
+  {
+    "id": 30, "day": 30, "level": 5, "category": "reflection", "points": 40, "easier_id": 7,
+    "title": "Final reflection: retake the quiz and write to yourself",
+    "title_hi": "अंतिम समीक्षा: क्विज़ दोबारा दें और खुद को पत्र लिखें",
+    "title_hinglish": "Final reflection: quiz dobara do aur khud ko letter likho",
+    "description": "Retake the 5-question confidence quiz in Progress, then write three lines to your day-1 self about what has changed.",
+    "description_hi": "प्रोग्रेस में 5 सवालों वाली कॉन्फिडेंस क्विज़ दोबारा दें, फिर तीन पंक्तियों में अपने दिन-1 वाले रूप को लिखें कि क्या बदला।",
+    "description_hinglish": "Progress mein 5-question confidence quiz dobara do, phir 3 lines mein apne day-1 wale self ko likho ki kya badla."
+  }
+]
